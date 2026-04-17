@@ -66,14 +66,21 @@
     "backHome": "← DopaBrain Beranda"
   },
   "result": {
-    "percentile": "Teratas"
+    "percentile": "Teratas",
+    "nextStepLabel": "Langkah berikutnya",
+    "nextStepDesc": "Buka tes lanjutan yang paling cocok dengan hasil golongan darahmu saat ini.",
+    "nextStepCta": "Buka tes lanjutan",
+    "jumpToMore": "Lihat lebih banyak tes rekomendasi"
   },
   "related": {
     "title": "Tes Terkait",
     "zodiacMatch": "Kecocokan Zodiak",
     "mbtiLove": "MBTI Cinta",
     "nameMatch": "Kecocokan Nama",
-    "animalPersonality": "Kepribadian Hewan"
+    "animalPersonality": "Kepribadian Hewan",
+    "attachmentStyle": "Gaya kelekatan",
+    "eqTest": "Tes EQ",
+    "colorPersonality": "Kepribadian warna"
   },
   "error": {
     "storage": "Beberapa fitur mungkin terbatas dalam mode privat.",

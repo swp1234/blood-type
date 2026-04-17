@@ -66,14 +66,21 @@
     "backHome": "← DopaBrain Ana Sayfa"
   },
   "result": {
-    "percentile": "En iyi"
+    "percentile": "En iyi",
+    "nextStepLabel": "Sonraki ?neri",
+    "nextStepDesc": "Kan grubu sonucuna en iyi uyan devam testini a?.",
+    "nextStepCta": "Devam testini a?",
+    "jumpToMore": "Daha fazla ?nerilen test g?r"
   },
   "related": {
     "title": "İlgili Testler",
     "zodiacMatch": "Burç Uyumu",
     "mbtiLove": "MBTI Aşk",
     "nameMatch": "İsim Uyumu",
-    "animalPersonality": "Hayvan Kişiliği"
+    "animalPersonality": "Hayvan Kişiliği",
+    "attachmentStyle": "Ba?lanma stili",
+    "eqTest": "EQ Testi",
+    "colorPersonality": "Renk ki?ili?i"
   },
   "error": {
     "storage": "Gizli modda bazı özellikler sınırlı olabilir.",

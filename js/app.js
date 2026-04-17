@@ -8,8 +8,17 @@ class BloodTypeApp {
         this.currentBloodType = null;
         this.selectedTab = 'personality';
         this.particleSystem = null;
+        this.resultInlineAdLoaded = false;
+        this.staticAdsLoaded = false;
+        this.recommendationMap = {
+            A: ['attachment-style', 'mbti-love', 'eq-test', 'color-personality'],
+            B: ['color-personality', 'mbti-love', 'attachment-style', 'eq-test'],
+            O: ['eq-test', 'attachment-style', 'mbti-love', 'color-personality'],
+            AB: ['mbti-love', 'eq-test', 'color-personality', 'attachment-style']
+        };
         this.initializeElements();
         this.attachEventListeners();
+        this.initializeStaticAds();
     }
 
     /**
@@ -213,6 +222,109 @@ class BloodTypeApp {
         this.shareBtn = document.getElementById('share-btn');
         this.downloadBtn = document.getElementById('download-btn');
         this.particleCanvas = document.getElementById('particle-canvas');
+        this.relatedCards = document.getElementById('related-cards');
+        this.relatedJumpBtn = document.getElementById('related-jump-btn');
+        this.resultInlineAd = document.getElementById('result-inline-ad');
+        this.primaryRelatedIcon = document.getElementById('primary-related-icon');
+        this.primaryRelatedTitle = document.getElementById('primary-related-title');
+        this.primaryRelatedDesc = document.getElementById('primary-related-desc');
+        this.primaryRelatedCta = document.getElementById('primary-related-cta');
+        this.primaryRelatedCtaText = document.getElementById('primary-related-cta-text');
+    }
+
+    trackEvent(name, params) {
+        if (typeof gtag !== 'function') return;
+        gtag('event', name, Object.assign({ event_category: 'blood_type' }, params || {}));
+    }
+
+    getCurrentLang() {
+        if (window.i18n && typeof window.i18n.getCurrentLanguage === 'function') {
+            return window.i18n.getCurrentLanguage();
+        }
+        return document.documentElement.lang || 'en';
+    }
+
+    getShareUrl() {
+        const url = new URL(window.location.origin + window.location.pathname);
+        url.searchParams.set('lang', this.getCurrentLang());
+        return url.toString();
+    }
+
+    initializeStaticAds() {
+        if (this.staticAdsLoaded || typeof document === 'undefined') return;
+        document.querySelectorAll('.ad-container .adsbygoogle').forEach((adNode) => {
+            try {
+                (window.adsbygoogle = window.adsbygoogle || []).push({});
+            } catch (error) {
+                // Ad blockers and delayed AdSense init are non-fatal.
+            }
+        });
+        this.staticAdsLoaded = true;
+    }
+
+    prioritizeRelatedCards(type) {
+        if (!this.relatedCards) return;
+
+        const cards = Array.from(this.relatedCards.querySelectorAll('.related-card'));
+        const order = this.recommendationMap[type] || this.recommendationMap.A;
+        const rankMap = {};
+        order.forEach((key, index) => {
+            rankMap[key] = index;
+        });
+
+        cards.sort((a, b) => {
+            const aKey = a.getAttribute('data-related-key') || '';
+            const bKey = b.getAttribute('data-related-key') || '';
+            const aRank = Object.prototype.hasOwnProperty.call(rankMap, aKey) ? rankMap[aKey] : 999;
+            const bRank = Object.prototype.hasOwnProperty.call(rankMap, bKey) ? rankMap[bKey] : 999;
+            return aRank - bRank;
+        });
+
+        cards.forEach((card, index) => {
+            card.classList.toggle('is-featured', index < 2);
+            card.setAttribute('data-related-rank', String(index + 1));
+            this.relatedCards.appendChild(card);
+        });
+    }
+
+    updatePrimaryRecommendation() {
+        if (!this.relatedCards || !this.primaryRelatedTitle || !this.primaryRelatedCta || !this.primaryRelatedIcon || !this.primaryRelatedDesc || !this.primaryRelatedCtaText) {
+            return;
+        }
+
+        const firstCard = this.relatedCards.querySelector('.related-card');
+        if (!firstCard) return;
+
+        const titleEl = firstCard.querySelector('.related-name');
+        const iconEl = firstCard.querySelector('.related-icon');
+        const cardColor = firstCard.style.getPropertyValue('--card-color') || '';
+
+        this.primaryRelatedIcon.innerHTML = iconEl ? iconEl.innerHTML : '&#128149;';
+        this.primaryRelatedTitle.textContent = titleEl ? titleEl.textContent.trim() : 'Attachment Style';
+        this.primaryRelatedDesc.textContent = i18n.t('result.nextStepDesc');
+        this.primaryRelatedCtaText.textContent = i18n.t('result.nextStepCta');
+        this.primaryRelatedCta.setAttribute('href', firstCard.getAttribute('href') || '#');
+        this.primaryRelatedCta.setAttribute('data-related-key', firstCard.getAttribute('data-related-key') || '');
+        this.primaryRelatedCta.setAttribute('data-related-rank', firstCard.getAttribute('data-related-rank') || '1');
+        if (cardColor) {
+            this.primaryRelatedCta.style.setProperty('--card-color', cardColor.trim());
+        }
+    }
+
+    ensureResultAdLoaded() {
+        if (this.resultInlineAdLoaded || !this.resultInlineAd) return;
+        const adNode = this.resultInlineAd.querySelector('.adsbygoogle');
+        if (!adNode) return;
+
+        try {
+            (window.adsbygoogle = window.adsbygoogle || []).push({});
+            this.resultInlineAdLoaded = true;
+            this.trackEvent('blood_type_result_ad_impression', {
+                blood_type: this.currentBloodType || ''
+            });
+        } catch (error) {
+            // Ad blockers and delayed AdSense init are non-fatal.
+        }
     }
 
     /**
@@ -247,6 +359,34 @@ class BloodTypeApp {
         }
         if (this.downloadBtn) {
             this.downloadBtn.addEventListener('click', () => this.downloadResultCard());
+        }
+        if (this.primaryRelatedCta) {
+            this.primaryRelatedCta.addEventListener('click', () => {
+                this.trackEvent('blood_type_primary_cta_click', {
+                    blood_type: this.currentBloodType || '',
+                    related_key: this.primaryRelatedCta.getAttribute('data-related-key') || '',
+                    related_rank: Number(this.primaryRelatedCta.getAttribute('data-related-rank') || '1')
+                });
+            });
+        }
+        if (this.relatedJumpBtn) {
+            this.relatedJumpBtn.addEventListener('click', () => {
+                this.relatedCards?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                this.trackEvent('blood_type_related_jump_click', {
+                    blood_type: this.currentBloodType || ''
+                });
+            });
+        }
+        if (this.relatedCards) {
+            this.relatedCards.querySelectorAll('.related-card').forEach((card) => {
+                card.addEventListener('click', () => {
+                    this.trackEvent('blood_type_related_click', {
+                        blood_type: this.currentBloodType || '',
+                        related_key: card.getAttribute('data-related-key') || '',
+                        related_rank: Number(card.getAttribute('data-related-rank') || '0')
+                    });
+                });
+            });
         }
 
         // Language selector
@@ -299,6 +439,13 @@ class BloodTypeApp {
                 gtag('event', 'engagement', { event_category: 'blood_type', event_label: 'first_interaction' });
             }
         }
+        this.trackEvent('quiz_start', {
+            test_type: 'blood_type',
+            lang: this.getCurrentLang()
+        });
+        this.trackEvent('blood_type_select', {
+            blood_type: type
+        });
         this.currentBloodType = type;
         this.displayResults(type);
     }
@@ -333,6 +480,10 @@ class BloodTypeApp {
         // Percentile stat
         this.displayPercentile(type);
 
+        this.prioritizeRelatedCards(type);
+        this.updatePrimaryRecommendation();
+        this.ensureResultAdLoaded();
+
         // Show results screen
         this.selectionScreen.classList.remove('active');
         this.resultsScreen.classList.add('active');
@@ -343,6 +494,14 @@ class BloodTypeApp {
 
         // Trigger particle effect
         this.triggerBloodDropEffect();
+        this.trackEvent('result_view', {
+            blood_type: type,
+            primary_followup: this.primaryRelatedCta?.getAttribute('data-related-key') || '',
+            lang: this.getCurrentLang()
+        });
+        this.trackEvent('quiz_complete', {
+            blood_type: type
+        });
     }
 
     /**
@@ -497,9 +656,11 @@ class BloodTypeApp {
             }
         });
 
-        // Re-render ads
-        if (typeof adsbygoogle !== 'undefined') {
-            adsbygoogle.push({});
+        if (this.currentBloodType) {
+            this.trackEvent('blood_type_tab_click', {
+                blood_type: this.currentBloodType,
+                tab_name: tabName
+            });
         }
     }
 
@@ -509,6 +670,10 @@ class BloodTypeApp {
     showPremiumModal() {
         this.premiumModal.removeAttribute('hidden');
         document.body.style.overflow = 'hidden';
+        this.trackEvent('blood_type_premium_open', {
+            blood_type: this.currentBloodType || '',
+            tab_name: this.selectedTab
+        });
     }
 
     /**
@@ -563,6 +728,9 @@ class BloodTypeApp {
             this.watchAdBtn.textContent = '✨ AI Deep Analysis';
             this.watchAdBtn.disabled = false;
         }, 2000);
+        this.trackEvent('blood_type_premium_unlock', {
+            blood_type: this.currentBloodType || ''
+        });
     }
 
     /**
@@ -570,15 +738,22 @@ class BloodTypeApp {
      */
     async shareResults() {
         const data = this.getBloodTypeData()[this.currentBloodType];
+        this.trackEvent('blood_type_share_open', {
+            blood_type: this.currentBloodType || ''
+        });
         const shareData = {
             title: (window.i18n?.t('canvas.shareTitle') || 'My Blood Type: {title}').replace('{title}', data.title),
             text: (window.i18n?.t('share.text') || 'Check out my blood type analysis: {title} - {summary}').replace('{title}', data.title).replace('{summary}', data.summary),
-            url: window.location.href
+            url: this.getShareUrl()
         };
 
         if (navigator.share) {
             try {
                 await navigator.share(shareData);
+                this.trackEvent('blood_type_share_click', {
+                    blood_type: this.currentBloodType || '',
+                    method: 'native'
+                });
             } catch (err) {
                 if (err.name !== 'AbortError') {
                     console.error('Share failed:', err);
@@ -597,9 +772,13 @@ class BloodTypeApp {
         const data = this.getBloodTypeData()[this.currentBloodType];
         const text = (window.i18n?.t('share.text') || 'Check out my blood type analysis: {title} - {summary}').replace('{title}', data.title).replace('{summary}', data.summary);
         const encodedText = encodeURIComponent(text);
-        const currentUrl = encodeURIComponent(window.location.href);
+        const currentUrl = encodeURIComponent(this.getShareUrl());
 
         const shareUrl = `https://twitter.com/intent/tweet?text=${encodedText}&url=${currentUrl}`;
+        this.trackEvent('blood_type_share_click', {
+            blood_type: this.currentBloodType || '',
+            method: 'twitter_fallback'
+        });
         window.open(shareUrl, '_blank', 'width=600,height=400');
     }
 
@@ -665,6 +844,9 @@ class BloodTypeApp {
         link.href = canvas.toDataURL('image/png');
         link.download = `blood-type-${this.currentBloodType}.png`;
         link.click();
+        this.trackEvent('blood_type_download_click', {
+            blood_type: this.currentBloodType || ''
+        });
     }
 
     /**
@@ -777,6 +959,9 @@ class BloodTypeApp {
         this.resultsScreen.classList.remove('active');
         this.selectionScreen.classList.add('active');
         this.shareSection.setAttribute('hidden', '');
+        this.trackEvent('blood_type_retry_click', {
+            blood_type: this.currentBloodType || ''
+        });
         this.currentBloodType = null;
         this.switchTab('personality');
     }

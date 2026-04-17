@@ -67,14 +67,21 @@
     "backHome": "← DopaBrain 홈"
   },
   "result": {
-    "percentile": "상위"
+    "percentile": "상위",
+    "nextStepLabel": "?? ??",
+    "nextStepDesc": "?? ??? ??? ?? ? ?? ?? ???? ?? ?????.",
+    "nextStepCta": "?? ??? ??",
+    "jumpToMore": "?? ??? ? ??"
   },
   "related": {
     "title": "관련 테스트",
     "zodiacMatch": "별자리 궁합",
     "mbtiLove": "MBTI 연애",
     "nameMatch": "이름 궁합",
-    "animalPersonality": "동물 성격"
+    "animalPersonality": "동물 성격",
+    "attachmentStyle": "?? ??",
+    "eqTest": "EQ ???",
+    "colorPersonality": "?? ?? ???"
   },
   "error": {
     "storage": "개인 정보 보호 모드에서는 일부 기능이 제한될 수 있습니다.",

@@ -66,14 +66,21 @@
     "backHome": "← DopaBrain Accueil"
   },
   "result": {
-    "percentile": "Top"
+    "percentile": "Top",
+    "nextStepLabel": "Prochaine recommandation",
+    "nextStepDesc": "Ouvre le test compl?mentaire le plus adapt? ? ton r?sultat de groupe sanguin.",
+    "nextStepCta": "Ouvrir le test suivant",
+    "jumpToMore": "Voir plus de tests recommand?s"
   },
   "related": {
     "title": "Tests Similaires",
     "zodiacMatch": "Compatibilite Zodiacale",
     "mbtiLove": "MBTI Amour",
     "nameMatch": "Compatibilite des Prenoms",
-    "animalPersonality": "Personnalite Animale"
+    "animalPersonality": "Personnalite Animale",
+    "attachmentStyle": "Style d?attachement",
+    "eqTest": "Test de QE",
+    "colorPersonality": "Personnalit? des couleurs"
   },
   "error": {
     "storage": "Certaines fonctions peuvent être limitées en mode privé.",

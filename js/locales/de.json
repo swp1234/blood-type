@@ -66,14 +66,21 @@
     "backHome": "← DopaBrain Startseite"
   },
   "result": {
-    "percentile": "Top"
+    "percentile": "Top",
+    "nextStepLabel": "N?chste Empfehlung",
+    "nextStepDesc": "?ffne den Folgetest, der am besten zu deinem Blutgruppenergebnis passt.",
+    "nextStepCta": "Folgetest ?ffnen",
+    "jumpToMore": "Weitere empfohlene Tests ansehen"
   },
   "related": {
     "title": "Verwandte Tests",
     "zodiacMatch": "Sternzeichen-Match",
     "mbtiLove": "MBTI Liebe",
     "nameMatch": "Namens-Match",
-    "animalPersonality": "Tier-Persönlichkeit"
+    "animalPersonality": "Tier-Persönlichkeit",
+    "attachmentStyle": "Bindungsstil",
+    "eqTest": "EQ-Test",
+    "colorPersonality": "Farbpers?nlichkeit"
   },
   "error": {
     "storage": "Einige Funktionen sind im privaten Modus eingeschränkt.",
