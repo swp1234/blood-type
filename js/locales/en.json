@@ -71,21 +71,14 @@
     "backHome": "← DopaBrain Home"
   },
   "result": {
-    "percentile": "Top",
-    "nextStepLabel": "Best Next Step",
-    "nextStepDesc": "Open the strongest follow-up test for your blood type result.",
-    "nextStepCta": "Open Follow-up",
-    "jumpToMore": "See More Related Tests"
+    "percentile": "Top"
   },
   "related": {
     "title": "Related Tests",
     "zodiacMatch": "Zodiac Match",
     "mbtiLove": "MBTI Love",
     "nameMatch": "Name Match",
-    "animalPersonality": "Animal Personality",
-    "attachmentStyle": "Attachment Style",
-    "eqTest": "EQ Test",
-    "colorPersonality": "Color Personality"
+    "animalPersonality": "Animal Personality"
   },
   "error": {
     "storage": "Some features may be limited in private mode. You can continue.",

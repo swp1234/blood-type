@@ -8,14 +8,7 @@ class BloodTypeApp {
         this.currentBloodType = null;
         this.selectedTab = 'personality';
         this.particleSystem = null;
-        this.resultInlineAdLoaded = false;
         this.staticAdsLoaded = false;
-        this.recommendationMap = {
-            A: ['attachment-style', 'mbti-love', 'eq-test', 'color-personality'],
-            B: ['color-personality', 'mbti-love', 'attachment-style', 'eq-test'],
-            O: ['eq-test', 'attachment-style', 'mbti-love', 'color-personality'],
-            AB: ['mbti-love', 'eq-test', 'color-personality', 'attachment-style']
-        };
         this.initializeElements();
         this.attachEventListeners();
         this.initializeStaticAds();
@@ -223,13 +216,6 @@ class BloodTypeApp {
         this.downloadBtn = document.getElementById('download-btn');
         this.particleCanvas = document.getElementById('particle-canvas');
         this.relatedCards = document.getElementById('related-cards');
-        this.relatedJumpBtn = document.getElementById('related-jump-btn');
-        this.resultInlineAd = document.getElementById('result-inline-ad');
-        this.primaryRelatedIcon = document.getElementById('primary-related-icon');
-        this.primaryRelatedTitle = document.getElementById('primary-related-title');
-        this.primaryRelatedDesc = document.getElementById('primary-related-desc');
-        this.primaryRelatedCta = document.getElementById('primary-related-cta');
-        this.primaryRelatedCtaText = document.getElementById('primary-related-cta-text');
     }
 
     trackEvent(name, params) {
@@ -262,69 +248,13 @@ class BloodTypeApp {
         this.staticAdsLoaded = true;
     }
 
-    prioritizeRelatedCards(type) {
+    syncRelatedCards() {
         if (!this.relatedCards) return;
 
-        const cards = Array.from(this.relatedCards.querySelectorAll('.related-card'));
-        const order = this.recommendationMap[type] || this.recommendationMap.A;
-        const rankMap = {};
-        order.forEach((key, index) => {
-            rankMap[key] = index;
-        });
-
-        cards.sort((a, b) => {
-            const aKey = a.getAttribute('data-related-key') || '';
-            const bKey = b.getAttribute('data-related-key') || '';
-            const aRank = Object.prototype.hasOwnProperty.call(rankMap, aKey) ? rankMap[aKey] : 999;
-            const bRank = Object.prototype.hasOwnProperty.call(rankMap, bKey) ? rankMap[bKey] : 999;
-            return aRank - bRank;
-        });
-
-        cards.forEach((card, index) => {
+        Array.from(this.relatedCards.querySelectorAll('.related-card')).forEach((card, index) => {
             card.classList.toggle('is-featured', index < 2);
             card.setAttribute('data-related-rank', String(index + 1));
-            this.relatedCards.appendChild(card);
         });
-    }
-
-    updatePrimaryRecommendation() {
-        if (!this.relatedCards || !this.primaryRelatedTitle || !this.primaryRelatedCta || !this.primaryRelatedIcon || !this.primaryRelatedDesc || !this.primaryRelatedCtaText) {
-            return;
-        }
-
-        const firstCard = this.relatedCards.querySelector('.related-card');
-        if (!firstCard) return;
-
-        const titleEl = firstCard.querySelector('.related-name');
-        const iconEl = firstCard.querySelector('.related-icon');
-        const cardColor = firstCard.style.getPropertyValue('--card-color') || '';
-
-        this.primaryRelatedIcon.innerHTML = iconEl ? iconEl.innerHTML : '&#128149;';
-        this.primaryRelatedTitle.textContent = titleEl ? titleEl.textContent.trim() : 'Attachment Style';
-        this.primaryRelatedDesc.textContent = i18n.t('result.nextStepDesc');
-        this.primaryRelatedCtaText.textContent = i18n.t('result.nextStepCta');
-        this.primaryRelatedCta.setAttribute('href', firstCard.getAttribute('href') || '#');
-        this.primaryRelatedCta.setAttribute('data-related-key', firstCard.getAttribute('data-related-key') || '');
-        this.primaryRelatedCta.setAttribute('data-related-rank', firstCard.getAttribute('data-related-rank') || '1');
-        if (cardColor) {
-            this.primaryRelatedCta.style.setProperty('--card-color', cardColor.trim());
-        }
-    }
-
-    ensureResultAdLoaded() {
-        if (this.resultInlineAdLoaded || !this.resultInlineAd) return;
-        const adNode = this.resultInlineAd.querySelector('.adsbygoogle');
-        if (!adNode) return;
-
-        try {
-            (window.adsbygoogle = window.adsbygoogle || []).push({});
-            this.resultInlineAdLoaded = true;
-            this.trackEvent('blood_type_result_ad_impression', {
-                blood_type: this.currentBloodType || ''
-            });
-        } catch (error) {
-            // Ad blockers and delayed AdSense init are non-fatal.
-        }
     }
 
     /**
@@ -360,29 +290,12 @@ class BloodTypeApp {
         if (this.downloadBtn) {
             this.downloadBtn.addEventListener('click', () => this.downloadResultCard());
         }
-        if (this.primaryRelatedCta) {
-            this.primaryRelatedCta.addEventListener('click', () => {
-                this.trackEvent('blood_type_primary_cta_click', {
-                    blood_type: this.currentBloodType || '',
-                    related_key: this.primaryRelatedCta.getAttribute('data-related-key') || '',
-                    related_rank: Number(this.primaryRelatedCta.getAttribute('data-related-rank') || '1')
-                });
-            });
-        }
-        if (this.relatedJumpBtn) {
-            this.relatedJumpBtn.addEventListener('click', () => {
-                this.relatedCards?.scrollIntoView({ behavior: 'smooth', block: 'start' });
-                this.trackEvent('blood_type_related_jump_click', {
-                    blood_type: this.currentBloodType || ''
-                });
-            });
-        }
         if (this.relatedCards) {
             this.relatedCards.querySelectorAll('.related-card').forEach((card) => {
                 card.addEventListener('click', () => {
                     this.trackEvent('blood_type_related_click', {
                         blood_type: this.currentBloodType || '',
-                        related_key: card.getAttribute('data-related-key') || '',
+                        related_key: card.getAttribute('data-related-key') || card.getAttribute('href') || '',
                         related_rank: Number(card.getAttribute('data-related-rank') || '0')
                     });
                 });
@@ -480,9 +393,7 @@ class BloodTypeApp {
         // Percentile stat
         this.displayPercentile(type);
 
-        this.prioritizeRelatedCards(type);
-        this.updatePrimaryRecommendation();
-        this.ensureResultAdLoaded();
+        this.syncRelatedCards();
 
         // Show results screen
         this.selectionScreen.classList.remove('active');
@@ -496,7 +407,6 @@ class BloodTypeApp {
         this.triggerBloodDropEffect();
         this.trackEvent('result_view', {
             blood_type: type,
-            primary_followup: this.primaryRelatedCta?.getAttribute('data-related-key') || '',
             lang: this.getCurrentLang()
         });
         this.trackEvent('quiz_complete', {
