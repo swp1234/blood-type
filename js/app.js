@@ -237,14 +237,7 @@ class BloodTypeApp {
     }
 
     initializeStaticAds() {
-        if (this.staticAdsLoaded || typeof document === 'undefined') return;
-        document.querySelectorAll('.ad-container .adsbygoogle').forEach((adNode) => {
-            try {
-                (window.adsbygoogle = window.adsbygoogle || []).push({});
-            } catch (error) {
-                // Ad blockers and delayed AdSense init are non-fatal.
-            }
-        });
+        // Auto Ads owns placement and paid-impression measurement.
         this.staticAdsLoaded = true;
     }
 
