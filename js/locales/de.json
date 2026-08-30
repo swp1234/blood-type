@@ -48,10 +48,10 @@
     "text": "Meine Blutgruppenanalyse: {title} - {summary}"
   },
   "premium": {
-    "title": "Tiefenanalyse Freischalten",
-    "message": "Sehen Sie sich eine Anzeige an, um Ihre KI-gestützte Analyse zu sehen",
-    "watchAd": "Anzeige Ansehen (30 Sek)",
-    "deepAnalysis": "KI Tiefenanalyse (Anzeige Ansehen)"
+    "title": "Detaillierte Einordnung",
+    "message": "?ffne eine l?ngere, unterhaltungsorientierte Einordnung dieses Profils.",
+    "watchAd": "Details ansehen",
+    "deepAnalysis": "Detaillierte Einordnung ansehen"
   },
   "common": {
     "back": "Zurück"

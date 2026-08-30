@@ -1,7 +1,7 @@
 {
   "name": "Blood Type Personality Analysis",
   "short_name": "Blood Type Test",
-  "description": "Discover your unique personality traits and compatibility based on your blood type. Includes AI analysis and sharing features.",
+  "description": "Explore blood-type personality folklore as entertainment, with reflection prompts and sharing features.",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",

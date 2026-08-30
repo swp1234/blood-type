@@ -53,10 +53,10 @@
     "text": "Check out my blood type analysis: {title} - {summary}"
   },
   "premium": {
-    "title": "Unlock Deep Analysis",
-    "message": "Watch an ad to see your AI-powered analysis",
-    "watchAd": "Watch Ad (30 sec)",
-    "deepAnalysis": "AI Deep Analysis (Watch Ad)"
+    "title": "Detailed reflection",
+    "message": "Open a longer entertainment-oriented interpretation based on this profile.",
+    "watchAd": "View details",
+    "deepAnalysis": "View detailed reflection"
   },
   "common": {
     "back": "Back"

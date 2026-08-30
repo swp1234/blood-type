@@ -48,10 +48,10 @@
     "text": "我的血型分析：{title} - {summary}"
   },
   "premium": {
-    "title": "解锁深度分析",
-    "message": "观看广告以查看您的AI分析",
-    "watchAd": "观看广告 (30秒)",
-    "deepAnalysis": "AI深度分析(观看广告)"
+    "title": "????",
+    "message": "????????????????",
+    "watchAd": "????",
+    "deepAnalysis": "??????"
   },
   "common": {
     "back": "返回"

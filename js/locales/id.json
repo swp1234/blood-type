@@ -48,10 +48,10 @@
     "text": "Analisis golongan darah saya: {title} - {summary}"
   },
   "premium": {
-    "title": "Buka Analisis Mendalam",
-    "message": "Tonton iklan untuk melihat analisis berbasis AI Anda",
-    "watchAd": "Tonton Iklan (30 dtk)",
-    "deepAnalysis": "Analisis Mendalam AI (Tonton Iklan)"
+    "title": "Refleksi terperinci",
+    "message": "Buka penjelasan lebih panjang untuk hiburan berdasarkan profil ini.",
+    "watchAd": "Lihat detail",
+    "deepAnalysis": "Lihat refleksi terperinci"
   },
   "common": {
     "back": "Kembali"

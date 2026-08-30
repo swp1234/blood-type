@@ -48,10 +48,10 @@
     "text": "Mi análisis de tipo de sangre: {title} - {summary}"
   },
   "premium": {
-    "title": "Desbloquear Análisis Profundo",
-    "message": "Mira un anuncio para ver tu análisis impulsado por IA",
-    "watchAd": "Ver Anuncio (30 seg)",
-    "deepAnalysis": "Análisis Profundo de IA (Ver Anuncio)"
+    "title": "Reflexi?n detallada",
+    "message": "Abre una interpretaci?n m?s amplia y orientada al entretenimiento.",
+    "watchAd": "Ver detalles",
+    "deepAnalysis": "Ver reflexi?n detallada"
   },
   "common": {
     "back": "Atrás"

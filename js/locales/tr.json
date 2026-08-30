@@ -48,10 +48,10 @@
     "text": "Kan grubu analizim: {title} - {summary}"
   },
   "premium": {
-    "title": "Derin Analizi Kilidini Aç",
-    "message": "Yapay zeka destekli analizinizi görmek için bir reklam izleyin",
-    "watchAd": "Reklam İzle (30 sn)",
-    "deepAnalysis": "Yapay Zeka Derin Analizi (Reklam İzle)"
+    "title": "Ayr?nt?l? yorum",
+    "message": "Bu profile dayal? e?lence ama?l? daha uzun yorumu a??n.",
+    "watchAd": "Ayr?nt?lar? g?r",
+    "deepAnalysis": "Ayr?nt?l? yorumu g?r"
   },
   "common": {
     "back": "Geri"

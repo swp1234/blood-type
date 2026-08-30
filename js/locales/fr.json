@@ -48,10 +48,10 @@
     "text": "Mon analyse de groupe sanguin : {title} - {summary}"
   },
   "premium": {
-    "title": "Débloquer l'Analyse Approfondie",
-    "message": "Regardez une annonce pour voir votre analyse alimentée par l'IA",
-    "watchAd": "Regarder l'Annonce (30 s)",
-    "deepAnalysis": "Analyse Approfondie par IA (Regarder l'Annonce)"
+    "title": "R?flexion d?taill?e",
+    "message": "Ouvrez une interpr?tation plus longue, con?ue pour le divertissement.",
+    "watchAd": "Voir les d?tails",
+    "deepAnalysis": "Voir la r?flexion d?taill?e"
   },
   "common": {
     "back": "Retour"

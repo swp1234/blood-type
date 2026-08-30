@@ -1,6 +1,6 @@
 /**
  * Blood Type Personality Analysis App
- * Viral personality test with AI deep analysis, compatibility chart, and SNS sharing
+ * Entertainment-oriented personality reflection with compatibility and sharing
  */
 
 class BloodTypeApp {
@@ -209,9 +209,6 @@ class BloodTypeApp {
         this.tabContents = document.querySelectorAll('.tab-content');
         this.bloodTypeButtons = document.querySelectorAll('.blood-type-btn');
         this.shareSection = document.getElementById('share-section');
-        this.premiumModal = document.getElementById('premium-modal');
-        this.modalClose = document.querySelector('.modal-close');
-        this.watchAdBtn = document.getElementById('watch-ad-btn');
         this.shareBtn = document.getElementById('share-btn');
         this.downloadBtn = document.getElementById('download-btn');
         this.particleCanvas = document.getElementById('particle-canvas');
@@ -267,14 +264,10 @@ class BloodTypeApp {
             btn.addEventListener('click', () => this.switchTab(btn.dataset.tab));
         });
 
-        // Premium features
+        // Detailed reflection
         document.querySelectorAll('.premium-btn').forEach(btn => {
-            btn.addEventListener('click', () => this.showPremiumModal());
+            btn.addEventListener('click', () => this.showDetailedAnalysis());
         });
-
-        // Modal
-        this.modalClose.addEventListener('click', () => this.closePremiumModal());
-        this.watchAdBtn.addEventListener('click', () => this.watchAdAndUnlock());
 
         // Share buttons
         if (this.shareBtn) {
@@ -567,71 +560,31 @@ class BloodTypeApp {
         }
     }
 
-    /**
-     * Show premium modal
-     */
-    showPremiumModal() {
-        this.premiumModal.removeAttribute('hidden');
-        document.body.style.overflow = 'hidden';
-        this.trackEvent('blood_type_premium_open', {
-            blood_type: this.currentBloodType || '',
-            tab_name: this.selectedTab
-        });
-    }
-
-    /**
-     * Close premium modal
-     */
-    closePremiumModal() {
-        this.premiumModal.setAttribute('hidden', '');
-        document.body.style.overflow = '';
-    }
-
-    /**
-     * Watch ad and unlock premium content
-     */
-    async watchAdAndUnlock() {
-        this.watchAdBtn.textContent = '⏳ Loading Ad...';
-        this.watchAdBtn.disabled = true;
-
-        // Simulate ad watching
-        await new Promise(resolve => setTimeout(resolve, 2000));
-
-        this.watchAdBtn.textContent = '🎬 Ad Playing... (28 sec)';
-
-        await new Promise(resolve => setTimeout(resolve, 3000));
-
-        // Show premium content
+    showDetailedAnalysis() {
+        const data = this.getBloodTypeData()[this.currentBloodType];
         const deepAnalysis = `
             <div class="trait-group" style="background: rgba(231, 76, 60, 0.15); border-left: 4px solid var(--color-primary);">
-                <h3>🤖 AI Deep Analysis</h3>
+                <h3>Detailed reflection</h3>
                 <p style="color: var(--color-text-primary);">
-                    Based on your blood type, your subconscious behavioral patterns reveal:
-                    <br/><br/>
-                    <strong>Hidden Strength:</strong> Your ${this.currentBloodType} type predisposes you to unique problem-solving abilities that only become apparent under specific conditions.<br/>
-                    <strong>Growth Path:</strong> Focus on leveraging your natural strengths while being aware of potential blind spots in relationships.<br/>
-                    <strong>Compatibility Insight:</strong> Your best matches understand your subtle communication style and respect your personal boundaries.
+                    Blood-type personality is cultural folklore, not a scientific assessment. Use the ${data.title} profile as a conversation prompt:<br/><br/>
+                    <strong>Recognition:</strong> Which described quality feels familiar, and which does not?<br/>
+                    <strong>Context:</strong> When does that quality help you, and when might another approach work better?<br/>
+                    <strong>Connection:</strong> Ask someone you trust whether they notice the same pattern rather than treating the label as fact.
                 </p>
             </div>
         `;
 
-        // Append to personality tab
         const personalityTab = document.getElementById('personality-tab');
-        if (!personalityTab.querySelector('.premium-analysis')) {
+        let detail = personalityTab.querySelector('.premium-analysis');
+        if (!detail) {
             const div = document.createElement('div');
             div.className = 'premium-analysis';
             div.innerHTML = deepAnalysis;
             personalityTab.appendChild(div);
+            detail = div;
         }
-
-        this.closePremiumModal();
-        this.watchAdBtn.textContent = '✅ Premium Unlocked!';
-
-        setTimeout(() => {
-            this.watchAdBtn.textContent = '✨ AI Deep Analysis';
-            this.watchAdBtn.disabled = false;
-        }, 2000);
-        this.trackEvent('blood_type_premium_unlock', {
+        detail.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+        this.trackEvent('blood_type_detail_view', {
             blood_type: this.currentBloodType || ''
         });
     }

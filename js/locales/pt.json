@@ -48,10 +48,10 @@
     "text": "Minha análise de tipo sanguíneo: {title} - {summary}"
   },
   "premium": {
-    "title": "Desbloquear Análise Profunda",
-    "message": "Assista a um anúncio para ver sua análise alimentada por IA",
-    "watchAd": "Assistir Anúncio (30 seg)",
-    "deepAnalysis": "Análise Profunda de IA (Assistir Anúncio)"
+    "title": "Reflex?o detalhada",
+    "message": "Veja uma interpreta??o ampliada para entretenimento.",
+    "watchAd": "Ver detalhes",
+    "deepAnalysis": "Ver reflex?o detalhada"
   },
   "common": {
     "back": "Voltar"
