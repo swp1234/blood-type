@@ -187,3 +187,5 @@ try {
         getCurrentLanguage: () => 'en'
     };
 }
+
+window.i18n = i18n;

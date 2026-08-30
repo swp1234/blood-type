@@ -1,429 +1,127 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="theme-color" content="#0f0f23">
-    <meta name="description" content="What does your blood type say about you? Take a free A, B, O, AB personality test and discover your traits, love compatibility, and hidden strengths.">
-    <meta name="dateModified" content="2026-06-19">
-    <meta name="keywords" content="blood type, personality, analysis, compatibility, ABAB, blood type test">
-
-    <!-- Open Graph Tags -->
-    <meta property="og:title" content="Blood Type Personality Test | What Does Your Blood Type Say?">
-    <meta property="og:description" content="Discover what your blood type reveals about your personality, compatibility, and strengths. Trusted by thousands. Take the free blood type test now! 🩸">
-    <meta property="og:type" content="website">
-    <meta property="og:url" content="https://dopabrain.com/blood-type/">
-    <link rel="canonical" href="https://dopabrain.com/blood-type/">
-    <link rel="alternate" hreflang="ko" href="https://dopabrain.com/blood-type/?lang=ko">
-    <link rel="alternate" hreflang="en" href="https://dopabrain.com/blood-type/?lang=en">
-    <link rel="alternate" hreflang="zh" href="https://dopabrain.com/blood-type/?lang=zh">
-    <link rel="alternate" hreflang="hi" href="https://dopabrain.com/blood-type/?lang=hi">
-    <link rel="alternate" hreflang="ru" href="https://dopabrain.com/blood-type/?lang=ru">
-    <link rel="alternate" hreflang="ja" href="https://dopabrain.com/blood-type/?lang=ja">
-    <link rel="alternate" hreflang="es" href="https://dopabrain.com/blood-type/?lang=es">
-    <link rel="alternate" hreflang="pt" href="https://dopabrain.com/blood-type/?lang=pt">
-    <link rel="alternate" hreflang="id" href="https://dopabrain.com/blood-type/?lang=id">
-    <link rel="alternate" hreflang="tr" href="https://dopabrain.com/blood-type/?lang=tr">
-    <link rel="alternate" hreflang="de" href="https://dopabrain.com/blood-type/?lang=de">
-    <link rel="alternate" hreflang="fr" href="https://dopabrain.com/blood-type/?lang=fr">
-    <link rel="alternate" hreflang="x-default" href="https://dopabrain.com/blood-type/">
-    <meta property="og:image" content="https://dopabrain.com/blood-type/icon-512.svg">
-
-    <!-- Twitter Card -->
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Blood Type Personality Test | What Does Your Blood Type Say?">
-    <meta name="twitter:description" content="Discover what your blood type reveals about your personality, compatibility, and strengths. Trusted by thousands. Free instant results! 🩸">
-    <meta name="twitter:image" content="https://dopabrain.com/blood-type/icon-512.svg">
-    <meta name="twitter:url" content="https://dopabrain.com/blood-type/">
-
-    <!-- Schema.org -->
-    <script type="application/ld+json">
-    {
-        "@context": "https://schema.org",
-        "@type": "WebApplication",
-        "name": "Blood Type Personality Test",
-        "description": "Discover what your blood type reveals about your personality, compatibility, and strengths.",
-        "url": "https://dopabrain.com/blood-type/",
-        "applicationCategory": "LifestyleApplication",
-        "offers": {
-            "@type": "Offer",
-            "price": "0"
-        }
-    ,
-    "publisher": {
-        "@type": "Organization",
-        "name": "DopaBrain",
-        "url": "https://dopabrain.com/"
-    }
-}
-    </script>
-    <!-- BreadcrumbList -->
-    <script type="application/ld+json">
-    {
-        "@context": "https://schema.org",
-        "@type": "BreadcrumbList",
-        "itemListElement": [
-            { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://dopabrain.com/" },
-            { "@type": "ListItem", "position": 2, "name": "Tests", "item": "https://dopabrain.com/portal/" },
-            { "@type": "ListItem", "position": 3, "name": "Personality Tests", "item": "https://dopabrain.com/portal/" },
-            { "@type": "ListItem", "position": 4, "name": "Blood Type Personality", "item": "https://dopabrain.com/blood-type/" }
-        ]
-    }
-    </script>
-
-    <!-- FAQPage -->
-    <script type="application/ld+json">
-    {
-        "@context": "https://schema.org",
-        "@type": "FAQPage",
-        "mainEntity": [
-            {
-                "@type": "Question",
-                "name": "What is blood type personality theory?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "Blood type personality theory originated in Japan and suggests that your blood type (A, B, O, or AB) influences your personality traits, temperament, and compatibility with others. While not scientifically proven, it remains hugely popular in East Asian cultures for fun self-discovery."
-                }
-            },
-            {
-                "@type": "Question",
-                "name": "Which blood types are compatible?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "In blood type personality compatibility, Type A is most compatible with A and AB, Type B with B and AB, Type O with O and AB, and Type AB is considered compatible with all blood types. These are based on personality theory, not medical compatibility."
-                }
-            },
-            {
-                "@type": "Question",
-                "name": "Is blood type personality scientifically proven?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "Blood type personality theory is not supported by scientific evidence. Large-scale studies have found no significant correlation between blood type and personality traits. However, it remains a popular cultural belief in Japan and Korea, similar to zodiac signs in Western cultures."
-                }
-            },
-            {
-                "@type": "Question",
-                "name": "What does my blood type say about me?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "According to the theory: Type A people are organized and considerate. Type B individuals are creative and free-spirited. Type O people are confident natural leaders. Type AB combines traits from both A and B, being rational yet emotional."
-                }
-            },
-            {
-                "@type": "Question",
-                "name": "What are the personality traits of A, B, O, and AB blood types?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "Type A: Organized, perfectionist, cooperative, anxious. Type B: Creative, passionate, selfish, optimistic. Type O: Confident, insensitive, leadership-oriented, outgoing. Type AB: Rational, indecisive, empathetic, unique. Each type has distinct strengths and areas for growth."
-                }
-            }
-        ]
-    }
-    </script>
-
-    <!-- GA4 -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-J8GSWM40TV"></script>
-    <script>
-        window.dataLayer = window.dataLayer || [];
-        function gtag(){dataLayer.push(arguments);}
-        gtag('js', new Date());
-        gtag('config', 'G-J8GSWM40TV');
-        setTimeout(function(){gtag('event','page_engage',{event_category:'blood_type',engagement_time_msec:5000})},5000);
-    </script>
-
-    <!-- AdSense -->
-    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3600813755953882" crossorigin="anonymous"></script>
-
-    <link rel="manifest" href="manifest.json">
-    <link rel="icon" href="icon-192.svg">
-    <link rel="apple-touch-icon" href="icon-192.svg">
-    <link rel="stylesheet" href="css/style.css">
-    <title data-i18n="title">Blood Type Personality Test - Free Instant Results | DopaBrain</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#8f2434">
+  <meta name="description" content="Choose A, B, O or AB to explore a blood-type personality stereotype, then compare it with what large studies actually found.">
+  <meta name="dateModified" content="2026-08-30">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Blood Type Culture Cards | Folklore vs Evidence">
+  <meta property="og:description" content="Explore familiar A, B, O and AB personality stereotypes with the scientific boundary kept visible.">
+  <meta property="og:url" content="https://dopabrain.com/blood-type/">
+  <meta property="og:image" content="https://dopabrain.com/portal/img/og/blood-type.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Blood Type Culture Cards | Folklore vs Evidence">
+  <meta name="twitter:description" content="Explore blood-type personality folklore without mistaking it for a scientific assessment.">
+  <meta name="twitter:image" content="https://dopabrain.com/portal/img/og/blood-type.png">
+  <meta name="twitter:url" content="https://dopabrain.com/blood-type/">
+  <link rel="canonical" href="https://dopabrain.com/blood-type/">
+  <link rel="alternate" hreflang="ko" href="https://dopabrain.com/blood-type/?lang=ko">
+  <link rel="alternate" hreflang="en" href="https://dopabrain.com/blood-type/?lang=en">
+  <link rel="alternate" hreflang="ja" href="https://dopabrain.com/blood-type/?lang=ja">
+  <link rel="alternate" hreflang="zh" href="https://dopabrain.com/blood-type/?lang=zh">
+  <link rel="alternate" hreflang="es" href="https://dopabrain.com/blood-type/?lang=es">
+  <link rel="alternate" hreflang="pt" href="https://dopabrain.com/blood-type/?lang=pt">
+  <link rel="alternate" hreflang="id" href="https://dopabrain.com/blood-type/?lang=id">
+  <link rel="alternate" hreflang="tr" href="https://dopabrain.com/blood-type/?lang=tr">
+  <link rel="alternate" hreflang="de" href="https://dopabrain.com/blood-type/?lang=de">
+  <link rel="alternate" hreflang="fr" href="https://dopabrain.com/blood-type/?lang=fr">
+  <link rel="alternate" hreflang="hi" href="https://dopabrain.com/blood-type/?lang=hi">
+  <link rel="alternate" hreflang="ru" href="https://dopabrain.com/blood-type/?lang=ru">
+  <link rel="alternate" hreflang="x-default" href="https://dopabrain.com/blood-type/">
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="icon-192.svg">
+  <link rel="stylesheet" href="css/style.css">
+  <title data-i18n="meta.title">Blood Type Culture Cards | Folklore vs Evidence</title>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"WebApplication","name":"Blood Type Culture Cards","description":"An entertainment tool for comparing blood-type personality folklore with research evidence.","url":"https://dopabrain.com/blood-type/","applicationCategory":"EntertainmentApplication","isAccessibleForFree":true,"publisher":{"@type":"Organization","name":"DopaBrain","url":"https://dopabrain.com/"}}
+  </script>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-J8GSWM40TV"></script>
+  <script>
+    window.dataLayer=window.dataLayer||[];
+    function gtag(){dataLayer.push(arguments)}
+    gtag('js',new Date());
+    gtag('config','G-J8GSWM40TV');
+  </script>
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3600813755953882" crossorigin="anonymous"></script>
 </head>
 <body>
-    <a href="#main-content" class="skip-link" data-i18n="accessibility.skipToMain">Skip to main content</a>
-    <div class="app-loader" id="app-loader">
-        <div class="loader-spinner"></div>
+  <div id="app-loader" class="app-loader" aria-hidden="true"><span></span></div>
+  <a class="skip-link" href="#main" data-i18n="accessibility.skip">Skip to the main content</a>
+  <header class="site-header">
+    <a class="brand" href="/portal/" aria-label="DopaBrain">DopaBrain</a>
+    <div class="language-selector">
+      <button id="lang-toggle" class="lang-toggle" type="button" aria-expanded="false" aria-controls="lang-menu">🌐</button>
+      <div id="lang-menu" class="lang-menu" hidden>
+        <button data-lang="ko">한국어</button><button data-lang="en">English</button>
+        <button data-lang="ja">日本語</button><button data-lang="zh">中文</button>
+        <button data-lang="es">Español</button><button data-lang="pt">Português</button>
+        <button data-lang="id">Bahasa Indonesia</button><button data-lang="tr">Türkçe</button>
+        <button data-lang="de">Deutsch</button><button data-lang="fr">Français</button>
+        <button data-lang="hi">हिन्दी</button><button data-lang="ru">Русский</button>
+      </div>
     </div>
-    <div class="container">
-        <!-- Theme Toggle -->
-        <button class="theme-toggle" id="theme-toggle" aria-label="Toggle theme">☀️</button>
+  </header>
 
-        <!-- Language Selector -->
-        <div class="language-selector">
-            <button id="lang-toggle" class="lang-toggle" aria-label="Language">
-                <span class="flag">🌐</span>
-            </button>
-            <div id="lang-menu" class="lang-menu" hidden>
-                <button class="lang-option" data-lang="ko" aria-label="한국어">🇰🇷 한국어</button>
-                <button class="lang-option" data-lang="en" aria-label="English">🇺🇸 English</button>
-                <button class="lang-option" data-lang="ja" aria-label="日本語">🇯🇵 日本語</button>
-                <button class="lang-option" data-lang="zh" aria-label="中文">🇨🇳 中文</button>
-                <button class="lang-option" data-lang="es" aria-label="Español">🇪🇸 Español</button>
-                <button class="lang-option" data-lang="pt" aria-label="Português">🇧🇷 Português</button>
-                <button class="lang-option" data-lang="id" aria-label="Indonesia">🇮🇩 Indonesia</button>
-                <button class="lang-option" data-lang="tr" aria-label="Türkçe">🇹🇷 Türkçe</button>
-                <button class="lang-option" data-lang="de" aria-label="Deutsch">🇩🇪 Deutsch</button>
-                <button class="lang-option" data-lang="fr" aria-label="Français">🇫🇷 Français</button>
-                <button class="lang-option" data-lang="hi" aria-label="हिन्दी">🇮🇳 हिन्दी</button>
-                <button class="lang-option" data-lang="ru" aria-label="Русский">🇷🇺 Русский</button>
-            </div>
-        </div>
-
-        <!-- Header -->
-        <header class="header">
-            <div class="header-content">
-                <h1 class="title" data-i18n="app.title">Blood Type Personality</h1>
-                <p class="subtitle" data-i18n="app.subtitle">Discover Your Hidden Personality</p>
-            </div>
-        </header>
-
-        <!-- AdSense Top Banner -->
-
-
-        <!-- Main Content -->
-        <main class="main-content" id="main-content">
-            <!-- Screen 1: Selection -->
-            <section id="selection-screen" class="screen active">
-                <div class="screen-content">
-                    <!-- Hero: Animated Blood Drop -->
-                    <div class="hero-blood-drop">
-                        <svg viewBox="0 0 100 130">
-                            <defs>
-                                <linearGradient id="bloodGrad" x1="0" y1="0" x2="0" y2="1">
-                                    <stop offset="0%" stop-color="#e74c3c"/>
-                                    <stop offset="100%" stop-color="#c0392b"/>
-                                </linearGradient>
-                                <radialGradient id="bloodShine" cx="35%" cy="30%" r="50%">
-                                    <stop offset="0%" stop-color="rgba(255,255,255,0.4)"/>
-                                    <stop offset="100%" stop-color="rgba(255,255,255,0)"/>
-                                </radialGradient>
-                            </defs>
-                            <circle class="drop-ripple" cx="50" cy="90" r="20" fill="none" stroke="#e74c3c" stroke-width="1.5" opacity="0.4"/>
-                            <circle class="drop-ripple" cx="50" cy="90" r="20" fill="none" stroke="#e74c3c" stroke-width="1" opacity="0.2" style="animation-delay:1s"/>
-                            <path class="drop-body" d="M50 10 C50 10, 15 65, 15 85 C15 105, 30 120, 50 120 C70 120, 85 105, 85 85 C85 65, 50 10, 50 10Z" fill="url(#bloodGrad)"/>
-                            <path d="M40 55 C38 55, 28 75, 30 90 C31 98, 35 102, 40 102" fill="url(#bloodShine)" opacity="0.5"/>
-                        </svg>
-                    </div>
-
-                    <h2 data-i18n="selection.title">Select Your Blood Type</h2>
-                    <p data-i18n="selection.desc">Choose your blood type to begin your personality analysis</p>
-
-                    <!-- Result Preview Carousel -->
-                    <div class="result-carousel" aria-live="polite">
-                        <div class="carousel-track">
-                            <div class="carousel-item" data-i18n="engage.result1">Type A -- The Perfectionist</div>
-                            <div class="carousel-item" data-i18n="engage.result2">Type B -- The Free Spirit</div>
-                            <div class="carousel-item" data-i18n="engage.result3">Type O -- The Natural Leader</div>
-                            <div class="carousel-item" data-i18n="engage.result4">Type AB -- The Rational Genius</div>
-                        </div>
-                    </div>
-
-                    <!-- Social Proof Badge -->
-                    <div class="social-proof-badge" style="display:flex;justify-content:center;">
-                        <span class="badge-count">89,000+</span>
-                        <span class="badge-label" data-i18n="engage.proof">people analyzed their blood type</span>
-                    </div>
-
-                    <p style="font-size:13px;opacity:0.6;margin-top:4px;" data-i18n="selection.hint">Tap your blood type below for instant results</p>
-
-                    <div class="blood-type-grid">
-                        <button class="blood-type-btn" data-blood-type="A" aria-label="Blood Type A">
-                            <span class="blood-drop">A</span>
-                            <span class="blood-type-label" data-i18n="selection.typeA">Type A</span>
-                        </button>
-                        <button class="blood-type-btn" data-blood-type="B" aria-label="Blood Type B">
-                            <span class="blood-drop">B</span>
-                            <span class="blood-type-label" data-i18n="selection.typeB">Type B</span>
-                        </button>
-                        <button class="blood-type-btn" data-blood-type="O" aria-label="Blood Type O">
-                            <span class="blood-drop">O</span>
-                            <span class="blood-type-label" data-i18n="selection.typeO">Type O</span>
-                        </button>
-                        <button class="blood-type-btn" data-blood-type="AB" aria-label="Blood Type AB">
-                            <span class="blood-drop">AB</span>
-                            <span class="blood-type-label" data-i18n="selection.typeAB">Type AB</span>
-                        </button>
-                    </div>
-                </div>
-            </section>
-
-            <!-- Screen 2: Results -->
-            <section id="results-screen" class="screen">
-                <div class="screen-content">
-                    <button class="back-btn" id="back-btn" aria-label="Back">← <span data-i18n="common.back">Back</span></button>
-
-                    <!-- Blood Type Header -->
-                    <div class="result-header">
-                        <div class="result-blood-drop" id="result-blood-drop"></div>
-                        <h2 id="result-title"></h2>
-                        <p class="result-summary" id="result-summary" data-i18n="personality.summary"></p>
-                    </div>
-
-                    <!-- Tabs -->
-                    <div class="tabs">
-                        <button class="tab-btn active" data-tab="personality" data-i18n="tabs.personality">Personality</button>
-                        <button class="tab-btn" data-tab="compatibility" data-i18n="tabs.compatibility">Compatibility</button>
-                        <button class="tab-btn" data-tab="famous" data-i18n="tabs.famous">Famous People</button>
-                        <button class="tab-btn" data-tab="wellness" data-i18n="tabs.wellness">Wellness</button>
-                        <button class="tab-btn" data-tab="distribution" data-i18n="tabs.distribution">Distribution</button>
-                    </div>
-
-                    <!-- Personality Tab -->
-                    <div class="tab-content active" id="personality-tab">
-                        <div class="traits-container">
-                            <div class="trait-group">
-                                <h3 data-i18n="personality.strengths">Strengths</h3>
-                                <ul id="strengths-list"></ul>
-                            </div>
-                            <div class="trait-group">
-                                <h3 data-i18n="personality.weaknesses">Weaknesses</h3>
-                                <ul id="weaknesses-list"></ul>
-                            </div>
-                        </div>
-
-                        <div class="trait-group">
-                            <h3 data-i18n="personality.loveStyle">Love Style</h3>
-                            <p id="love-style"></p>
-                        </div>
-
-                        <div class="trait-group">
-                            <h3 data-i18n="personality.careerFit">Career Fit</h3>
-                            <p id="career-fit"></p>
-                        </div>
-
-                        <div class="trait-group">
-                            <h3 data-i18n="personality.stress">Stress Relief</h3>
-                            <p id="stress-relief"></p>
-                        </div>
-
-                        <button class="premium-btn" id="premium-btn-personality" data-i18n="premium.deepAnalysis">View Detailed Reflection</button>
-                    </div>
-
-                    <!-- Compatibility Tab -->
-                    <div class="tab-content" id="compatibility-tab">
-                        <h3 data-i18n="compatibility.title">Compatibility Chart</h3>
-                        <div class="compatibility-chart" id="compatibility-chart"></div>
-                        <p class="chart-legend" data-i18n="compatibility.legend">Rating scale: 1-5 stars</p>
-                    </div>
-
-                    <!-- Famous People Tab -->
-                    <div class="tab-content" id="famous-tab">
-                        <h3 data-i18n="famous.title">Famous People</h3>
-                        <div class="famous-people" id="famous-people"></div>
-                    </div>
-
-                    <!-- Wellness Tab -->
-                    <div class="tab-content" id="wellness-tab">
-                        <h3 data-i18n="wellness.title">Health & Wellness</h3>
-                        <div class="wellness-info" id="wellness-info"></div>
-                        <p class="disclaimer" data-i18n="wellness.disclaimer">*This is for educational purposes. Consult healthcare professionals for medical advice.</p>
-                    </div>
-
-                    <!-- Distribution Tab -->
-                    <div class="tab-content" id="distribution-tab">
-                        <h3 data-i18n="distribution.title">Blood Type Distribution</h3>
-                        <div class="distribution-container" id="distribution-container"></div>
-                    </div>
-
-                    <!-- Percentile Badge -->
-                    <div class="percentile-badge" id="percentileBadge">
-                        <span data-i18n="result.percentile">Top</span>
-                        <span class="percentile-value" id="percentileValue">50%</span>
-                    </div>
-
-                    <!-- Related Tests -->
-                    <div class="related-tests" id="relatedTests">
-                        <h3 data-i18n="related.title">Related Tests</h3>
-                        <div class="related-cards" id="related-cards">
-                            <a href="/zodiac-match/" class="related-card" data-related-key="zodiac-match" style="--card-color:#e74c3c">
-                                <span class="related-icon">&#9800;</span>
-                                <span class="related-name" data-i18n="related.zodiacMatch">Zodiac Match</span>
-                            </a>
-                            <a href="/mbti-love/" class="related-card" data-related-key="mbti-love" style="--card-color:#ff6b9d">
-                                <span class="related-icon">&#128145;</span>
-                                <span class="related-name" data-i18n="related.mbtiLove">MBTI Love</span>
-                            </a>
-                            <a href="/name-match/" class="related-card" data-related-key="name-match" style="--card-color:#9b59b6">
-                                <span class="related-icon">&#128149;</span>
-                                <span class="related-name" data-i18n="related.nameMatch">Name Match</span>
-                            </a>
-                            <a href="/animal-personality/" class="related-card" data-related-key="animal-personality" style="--card-color:#8e44ad">
-                                <span class="related-icon">&#128062;</span>
-                                <span class="related-name" data-i18n="related.animalPersonality">Animal Personality</span>
-                            </a>
-                        </div>
-                    </div>
-                </div>
-            </section>
-        </main>
-
-        <!-- Share Section -->
-        <div id="share-section" class="share-section" hidden>
-            <h3 data-i18n="share.title">Share Your Results</h3>
-            <div class="share-buttons">
-                <button id="share-btn" class="share-btn" aria-label="Share Results">
-                    📤 <span data-i18n="share.button">Share Results</span>
-                </button>
-                <button id="download-btn" class="share-btn" aria-label="Download Card">
-                    ⬇️ <span data-i18n="share.download">Download Card</span>
-                </button>
-            </div>
-        </div>
-
-        <!-- AdSense Bottom Banner -->
-
-
-        <!-- Particle Effect Container -->
-        <canvas id="particle-canvas"></canvas>
-    </div>
-
-    <!-- Service Worker Registration -->
-    <script>
-        if ('serviceWorker' in navigator) {
-            navigator.serviceWorker.register('sw.js').catch(err => console.log('SW registration failed:', err));
-        }
-    </script>
-
-    <script src="js/i18n.js"></script>
-    <script src="js/app.js"></script>
-    <!-- About Section (SEO) -->
-    <section style="max-width:480px;margin:24px auto;padding:0 16px;" id="about-blood-type">
-        <details style="background:rgba(128,128,128,0.06);border:1px solid rgba(128,128,128,0.15);border-radius:12px;margin-bottom:12px;overflow:hidden;">
-            <summary style="padding:16px 20px;cursor:pointer;font-weight:700;font-size:15px;list-style:none;display:flex;justify-content:space-between;align-items:center;" data-i18n="about.whatIsTitle">What Is Blood Type Personality?</summary>
-            <div style="padding:0 20px 16px;font-size:14px;line-height:1.7;opacity:0.8;">
-                <p data-i18n="about.whatIsDesc">Blood type personality theory (ketsueki-gata) originated in Japan in the early 20th century and suggests that your blood type influences your personality, temperament, and compatibility with others. While not scientifically validated, it remains one of the most popular personality frameworks in East Asia, similar to how Western cultures use zodiac signs.</p>
-                <ul style="margin-top:8px;padding-left:20px;">
-                    <li data-i18n="about.whatIs1">Popular in Japan, Korea, and other East Asian countries</li>
-                    <li data-i18n="about.whatIs2">Covers personality traits, love compatibility, and career fit</li>
-                    <li data-i18n="about.whatIs3">Used for fun self-discovery, not medical purposes</li>
-                </ul>
-            </div>
-        </details>
-        <details style="background:rgba(128,128,128,0.06);border:1px solid rgba(128,128,128,0.15);border-radius:12px;overflow:hidden;">
-            <summary style="padding:16px 20px;cursor:pointer;font-weight:700;font-size:15px;list-style:none;display:flex;justify-content:space-between;align-items:center;" data-i18n="about.traitsTitle">Blood Type Traits Overview</summary>
-            <div style="padding:0 20px 16px;font-size:14px;line-height:1.7;opacity:0.8;">
-                <p data-i18n="about.traitsDesc">Each blood type is associated with distinct personality characteristics. Type A individuals are known for being organized and detail-oriented. Type B people are creative and free-spirited. Type O individuals are natural leaders with confidence. Type AB combines qualities from both A and B types, making them unique and versatile.</p>
-                <ul style="margin-top:8px;padding-left:20px;">
-                    <li data-i18n="about.traits1">Type A: Organized, considerate, perfectionist, harmonious</li>
-                    <li data-i18n="about.traits2">Type B: Creative, passionate, flexible, independent</li>
-                    <li data-i18n="about.traits3">Type O: Confident, outgoing, leadership-oriented, generous</li>
-                    <li data-i18n="about.traits4">Type AB: Rational, empathetic, unique, adaptable</li>
-                </ul>
-            </div>
-        </details>
+  <main id="main" class="shell">
+    <section class="hero" aria-labelledby="page-title">
+      <p class="eyebrow" data-i18n="app.eyebrow">Cultural folklore · not a diagnosis</p>
+      <h1 id="page-title" data-i18n="app.title">Blood Type Culture Cards</h1>
+      <p class="lead" data-i18n="app.subtitle">See the familiar stereotype, then keep the evidence beside it.</p>
+      <div class="boundary" role="note">
+        <strong data-i18n="selection.evidence_title">What the research says</strong>
+        <p data-i18n="selection.evidence_body">A survey of more than 10,000 people found that blood type explained less than 0.3% of personality differences. These cards are conversation prompts, not measurements of you.</p>
+        <a href="https://www.jstage.jst.go.jp/article/jjpsy/advpub/0/advpub_85.13016/_article" target="_blank" rel="noopener noreferrer" data-i18n="selection.source">Read the large survey</a>
+      </div>
     </section>
 
-    <!-- Related Articles & Portal Link -->
-    <nav style="max-width:480px;margin:24px auto 0;padding:0 16px" aria-label="Related articles">
-        <p style="font-size:13px;font-weight:600;margin-bottom:8px;opacity:0.6;text-align:center" data-i18n="nav.relatedArticles">📖 Related Articles</p>
-        <div style="display:flex;flex-direction:column;gap:6px">
-            <a href="/portal/blog/en/blood-type-personality-guide.html" style="display:block;padding:10px 14px;background:rgba(128,128,128,0.1);border-radius:8px;text-decoration:none;color:inherit;font-size:13px;opacity:0.7">Blood Type Personality: A, B, AB, O Traits Guide</a>
-            <a href="/portal/blog/ko/blood-type-personality-guide.html" style="display:block;padding:10px 14px;background:rgba(128,128,128,0.1);border-radius:8px;text-decoration:none;color:inherit;font-size:13px;opacity:0.7">혈액형 성격 테스트 - A, B, AB, O형 완벽 가이드</a>
-            <a href="/portal/blog/ja/blood-type-personality.html" style="display:block;padding:10px 14px;background:rgba(128,128,128,0.1);border-radius:8px;text-decoration:none;color:inherit;font-size:13px;opacity:0.7">血液型性格診断 - A・B・AB・O型の特徴</a>
+    <section id="selection-screen" class="panel" aria-labelledby="choice-title">
+      <h2 id="choice-title" data-i18n="selection.title">Choose a blood type</h2>
+      <p data-i18n="selection.desc">No quiz, account or personal details. Your choice stays in this browser.</p>
+      <div class="type-grid">
+        <button class="type-button" type="button" data-blood-type="A"><span>A</span><small data-i18n="profiles.A.short">Organized · considerate</small></button>
+        <button class="type-button" type="button" data-blood-type="B"><span>B</span><small data-i18n="profiles.B.short">Creative · independent</small></button>
+        <button class="type-button" type="button" data-blood-type="O"><span>O</span><small data-i18n="profiles.O.short">Confident · social</small></button>
+        <button class="type-button" type="button" data-blood-type="AB"><span>AB</span><small data-i18n="profiles.AB.short">Analytical · adaptable</small></button>
+      </div>
+    </section>
+
+    <section id="result-screen" class="panel result" hidden aria-live="polite" aria-labelledby="result-title">
+      <button id="back-button" class="text-button" type="button">← <span data-i18n="common.back">Choose another</span></button>
+      <div class="result-mark" id="result-mark" aria-hidden="true"></div>
+      <p class="eyebrow" data-i18n="result.label">Traditional stereotype</p>
+      <h2 id="result-title"></h2>
+      <p id="result-summary" class="result-summary"></p>
+      <div class="reflection">
+        <h3 data-i18n="result.reflect_title">Use it as a prompt</h3>
+        <p data-i18n="result.reflect_body">Which words feel familiar, which do not, and what real experiences explain the difference? A label is less useful than your examples.</p>
+      </div>
+      <div class="evidence-card">
+        <h3 data-i18n="result.evidence_title">Evidence check</h3>
+        <p data-i18n="result.evidence_body">Studies do not support using ABO type to predict a person's character, relationships, career or health.</p>
+        <div class="source-links">
+          <a href="https://www.jstage.jst.go.jp/article/jjpsy/advpub/0/advpub_85.13016/_article" target="_blank" rel="noopener noreferrer" data-i18n="result.source_large">Large survey</a>
+          <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4433257/" target="_blank" rel="noopener noreferrer" data-i18n="result.source_small">Smaller study and limits</a>
         </div>
-        <p style="text-align:center;margin-top:16px"><a href="https://dopabrain.com/portal/" style="opacity:0.5;font-size:13px;text-decoration:none;color:inherit" data-i18n="nav.backHome">← DopaBrain Home</a></p>
-    </nav>
-    <script src="/portal/js/cross-promo.js" defer></script>
+      </div>
+      <button id="share-button" class="primary-button" type="button" data-i18n="share.button">Share this culture card</button>
+      <p id="share-status" class="status" role="status"></p>
+    </section>
+
+    <section class="related" aria-labelledby="related-title">
+      <h2 id="related-title" data-i18n="related.title">Continue with a real task</h2>
+      <div id="related-links" class="related-grid">
+        <a href="/reaction-test/" data-target-slug="reaction_test"><strong data-i18n="related.reaction">Reaction Time</strong><span data-i18n="related.reaction_desc">Measure five rounds</span></a>
+        <a href="/iq-test/" data-target-slug="iq_test"><strong data-i18n="related.iq">10-Puzzle Challenge</strong><span data-i18n="related.iq_desc">Solve without a timer</span></a>
+        <a href="/portal/blog/es/blood-type-personality.html" data-target-slug="es_blood_type_guide"><strong data-i18n="related.guide">Evidence guide</strong><span data-i18n="related.guide_desc">Culture, studies and limits</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer><a href="/portal/privacy.html" data-i18n="footer.privacy">Privacy</a><span>·</span><a href="/portal/" data-i18n="footer.home">DopaBrain home</a></footer>
+  <script src="js/i18n.js"></script>
+  <script src="js/app.js"></script>
+  <script>if('serviceWorker' in navigator){navigator.serviceWorker.register('sw.js').catch(()=>{})}</script>
 </body>
 </html>

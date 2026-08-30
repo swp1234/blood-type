@@ -1,114 +1,12 @@
 {
-  "title": "血型性格分析",
-  "app": {
-    "title": "血型性格分析",
-    "subtitle": "发现您隐藏的个性"
-  },
-  "selection": {
-    "title": "选择您的血型",
-    "desc": "选择您的血型以开始个性分析",
-    "typeA": "A型",
-    "typeB": "B型",
-    "typeO": "O型",
-    "typeAB": "AB型"
-  },
-  "personality": {
-    "summary": "性格分析",
-    "strengths": "优势",
-    "weaknesses": "劣势",
-    "loveStyle": "爱情风格",
-    "careerFit": "职业适合度",
-    "stress": "减压方法"
-  },
-  "tabs": {
-    "personality": "性格",
-    "compatibility": "兼容性",
-    "famous": "名人",
-    "wellness": "健康",
-    "distribution": "分布"
-  },
-  "compatibility": {
-    "title": "血型兼容性表",
-    "legend": "评分量表: 1-5 星"
-  },
-  "famous": {
-    "title": "名人"
-  },
-  "wellness": {
-    "title": "健康与健身",
-    "disclaimer": "*仅供教育目的。请咨询医疗专业人士获取医疗建议。"
-  },
-  "distribution": {
-    "title": "血型分布"
-  },
-  "share": {
-    "title": "分享您的结果",
-    "button": "分享结果",
-    "download": "下载卡片",
-    "text": "我的血型分析：{title} - {summary}"
-  },
-  "premium": {
-    "title": "????",
-    "message": "????????????????",
-    "watchAd": "????",
-    "deepAnalysis": "??????"
-  },
-  "common": {
-    "back": "返回"
-  },
-  "canvas": {
-    "bloodType": "{type}型血",
-    "summary": "摘要：",
-    "shareTitle": "我的血型：{title}"
-  },
-  "nav": {
-    "relatedArticles": "📖 相关文章",
-    "backHome": "← DopaBrain 首页"
-  },
-  "result": {
-    "percentile": "前",
-    "nextStepLabel": "?????",
-    "nextStepDesc": "??????????????????",
-    "nextStepCta": "??????",
-    "jumpToMore": "????????"
-  },
-  "related": {
-    "title": "相关测试",
-    "zodiacMatch": "星座配对",
-    "mbtiLove": "MBTI 恋爱",
-    "nameMatch": "姓名配对",
-    "animalPersonality": "动物性格",
-    "attachmentStyle": "????",
-    "eqTest": "????",
-    "colorPersonality": "??????"
-  },
-  "error": {
-    "storage": "隐私模式下部分功能可能受限。",
-    "data": "数据加载错误，请刷新页面。",
-    "canvas": "图形渲染问题，请重试。",
-    "audio": "音频不可用，可继续使用。",
-    "network": "请检查网络连接后重试。",
-    "general": "出现问题，请刷新或重试。"
-  },
-  "engage": {
-    "cta": "揭示你的血型性格",
-    "proof": "人已分析了他们的血型",
-    "result1": "A型 -- 完美主义者",
-    "result2": "B型 -- 自由精神",
-    "result3": "O型 -- 天生领导者",
-    "result4": "AB型 -- 理性天才"
-  },
-  "about": {
-    "whatIsTitle": "什么是血型性格?",
-    "whatIsDesc": "血型性格理论起源于20世纪初的日本，认为血型会影响性格和兼容性。虽然未经科学验证，但在东亚地区仍然非常流行。",
-    "whatIs1": "在日本、韩国等东亚国家非常流行",
-    "whatIs2": "涵盖性格特征、恋爱兼容性和职业适配",
-    "whatIs3": "趣味自我发现工具，非医学用途",
-    "traitsTitle": "血型性格特征概览",
-    "traitsDesc": "每种血型都有独特的性格特征。A型有条理，B型富创造力，O型是天生领袖，AB型结合两者特质。",
-    "traits1": "A型: 有条理、体贴、完美主义、和谐",
-    "traits2": "B型: 有创造力、热情、灵活、独立",
-    "traits3": "O型: 自信、外向、领导力、慷慨",
-    "traits4": "AB型: 理性、共情、独特、适应力强"
-  }
+  "meta":{"title":"血型文化卡片｜民间说法与研究证据","description":"查看A、B、O和AB型的常见性格说法，同时了解科学研究的结论。"},
+  "app":{"eyebrow":"文化民俗 · 不是诊断","title":"血型文化卡片","subtitle":"看看熟悉的说法，再对照旁边的研究证据。"},
+  "selection":{"evidence_title":"研究怎么说","evidence_body":"一项超过一万人的调查发现，血型解释的性格差异不到0.3%。这些卡片只是聊天话题，不是对你的测量。","source":"阅读大型调查","title":"选择血型","desc":"无需答题、注册或填写个人信息。你的选择只在本浏览器中使用。"},
+  "profiles":{"A":{"short":"有条理 · 体贴","title":"流行说法中的A型","summary":"传统上常被描述为有条理、体贴和谨慎。这是文化刻板印象，不是性格测试结果。"},"B":{"short":"有创意 · 独立","title":"流行说法中的B型","summary":"传统上常被描述为有创意、独立和随性。这是文化刻板印象，不是性格测试结果。"},"O":{"short":"自信 · 合群","title":"流行说法中的O型","summary":"传统上常被描述为自信、合群和果断。这是文化刻板印象，不是性格测试结果。"},"AB":{"short":"善分析 · 适应强","title":"流行说法中的AB型","summary":"传统上常被描述为善于分析、适应力强且难以归类。这是文化刻板印象，不是性格测试结果。"}},
+  "result":{"label":"传统刻板印象","reflect_title":"把它当作一个问题","reflect_body":"哪些词让你觉得熟悉，哪些不符合？哪些真实经历能解释这种差异？具体例子比标签更有用。","evidence_title":"核对证据","evidence_body":"研究不支持用ABO血型预测一个人的性格、关系、职业或健康。","source_large":"大型调查","source_small":"较小研究及其局限"},
+  "common":{"back":"选择其他血型"},
+  "share":{"button":"分享文化卡片","title":"血型文化卡片","text":"比较血型性格的民间说法和研究的实际发现。","success":"已分享，未包含你选择的血型。","copied":"已复制链接，未包含你选择的血型。","error":"无法分享，请复制页面地址。"},
+  "related":{"title":"继续可实际测量的活动","reaction":"反应速度","reaction_desc":"测量五轮","iq":"10题谜题挑战","iq_desc":"不限时完成","guide":"证据指南","guide_desc":"文化、研究与局限"},
+  "footer":{"privacy":"隐私","home":"DopaBrain首页"},
+  "accessibility":{"skip":"跳到主要内容"}
 }

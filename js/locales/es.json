@@ -1,114 +1,12 @@
 {
-  "title": "Análisis de Personalidad por Tipo de Sangre",
-  "app": {
-    "title": "Análisis de Personalidad",
-    "subtitle": "Descubre Tu Personalidad Oculta"
-  },
-  "selection": {
-    "title": "Selecciona Tu Tipo de Sangre",
-    "desc": "Elige tu tipo de sangre para comenzar tu análisis de personalidad",
-    "typeA": "Tipo A",
-    "typeB": "Tipo B",
-    "typeO": "Tipo O",
-    "typeAB": "Tipo AB"
-  },
-  "personality": {
-    "summary": "Análisis de Personalidad",
-    "strengths": "Fortalezas",
-    "weaknesses": "Debilidades",
-    "loveStyle": "Estilo de Amor",
-    "careerFit": "Aptitud Profesional",
-    "stress": "Alivio del Estrés"
-  },
-  "tabs": {
-    "personality": "Personalidad",
-    "compatibility": "Compatibilidad",
-    "famous": "Personas Famosas",
-    "wellness": "Bienestar",
-    "distribution": "Distribución"
-  },
-  "compatibility": {
-    "title": "Tabla de Compatibilidad",
-    "legend": "Escala de calificación: 1-5 estrellas"
-  },
-  "famous": {
-    "title": "Personas Famosas"
-  },
-  "wellness": {
-    "title": "Salud y Bienestar",
-    "disclaimer": "*Esto es solo con fines educativos. Consulta a profesionales de la salud para consejo médico."
-  },
-  "distribution": {
-    "title": "Distribución de Tipo de Sangre"
-  },
-  "share": {
-    "title": "Comparte Tus Resultados",
-    "button": "Compartir Resultados",
-    "download": "Descargar Tarjeta",
-    "text": "Mi análisis de tipo de sangre: {title} - {summary}"
-  },
-  "premium": {
-    "title": "Reflexi?n detallada",
-    "message": "Abre una interpretaci?n m?s amplia y orientada al entretenimiento.",
-    "watchAd": "Ver detalles",
-    "deepAnalysis": "Ver reflexi?n detallada"
-  },
-  "common": {
-    "back": "Atrás"
-  },
-  "canvas": {
-    "bloodType": "Tipo de sangre {type}",
-    "summary": "Resumen:",
-    "shareTitle": "Mi tipo de sangre: {title}"
-  },
-  "nav": {
-    "relatedArticles": "📖 Artículos relacionados",
-    "backHome": "← DopaBrain Inicio"
-  },
-  "result": {
-    "percentile": "Top",
-    "nextStepLabel": "Siguiente recomendaci?n",
-    "nextStepDesc": "Abre el test complementario que mejor encaja con tu resultado de grupo sangu?neo.",
-    "nextStepCta": "Abrir test siguiente",
-    "jumpToMore": "Ver m?s tests recomendados"
-  },
-  "related": {
-    "title": "Tests Relacionados",
-    "zodiacMatch": "Compatibilidad Zodiacal",
-    "mbtiLove": "MBTI Amor",
-    "nameMatch": "Compatibilidad de Nombres",
-    "animalPersonality": "Personalidad Animal",
-    "attachmentStyle": "Estilo de apego",
-    "eqTest": "Test de EQ",
-    "colorPersonality": "Personalidad del color"
-  },
-  "error": {
-    "storage": "Algunas funciones pueden estar limitadas en modo privado.",
-    "data": "Error al cargar datos. Actualice la página.",
-    "canvas": "Problema de renderizado. Inténtelo de nuevo.",
-    "audio": "Audio no disponible. Puede continuar.",
-    "network": "Verifique su conexión e inténtelo de nuevo.",
-    "general": "Algo salió mal. Actualice o inténtelo de nuevo."
-  },
-  "engage": {
-    "cta": "Revela tu personalidad por tipo de sangre",
-    "proof": "personas analizaron su tipo de sangre",
-    "result1": "Tipo A -- El Perfeccionista",
-    "result2": "Tipo B -- El Espíritu Libre",
-    "result3": "Tipo O -- El Líder Natural",
-    "result4": "Tipo AB -- El Genio Racional"
-  },
-  "about": {
-    "whatIsTitle": "Que es la personalidad segun tipo de sangre?",
-    "whatIsDesc": "La teoria de personalidad por tipo de sangre se origino en Japon y sugiere que tu tipo de sangre influye en tu personalidad y compatibilidad. Sigue siendo muy popular en Asia Oriental.",
-    "whatIs1": "Popular en Japon, Corea y Asia Oriental",
-    "whatIs2": "Incluye rasgos de personalidad, compatibilidad y carrera",
-    "whatIs3": "Herramienta de autodescubrimiento divertida, no medica",
-    "traitsTitle": "Resumen de rasgos por tipo de sangre",
-    "traitsDesc": "Cada tipo de sangre tiene caracteristicas unicas. Tipo A organizados, B creativos, O lideres naturales y AB combina cualidades de ambos.",
-    "traits1": "Tipo A: Organizado, considerado, perfeccionista, armonioso",
-    "traits2": "Tipo B: Creativo, apasionado, flexible, independiente",
-    "traits3": "Tipo O: Seguro, sociable, lider, generoso",
-    "traits4": "Tipo AB: Racional, empatico, unico, adaptable"
-  }
+  "meta":{"title":"Tarjetas culturales del tipo de sangre | Folclore y evidencia","description":"Explora los estereotipos de A, B, O y AB sin perder de vista la evidencia científica."},
+  "app":{"eyebrow":"Folclore cultural · no es un diagnóstico","title":"Tarjetas culturales del tipo de sangre","subtitle":"Mira el estereotipo conocido y compáralo con la evidencia."},
+  "selection":{"evidence_title":"Qué dice la investigación","evidence_body":"Una encuesta con más de 10.000 personas halló que el tipo de sangre explicaba menos del 0,3 % de las diferencias de personalidad. Estas tarjetas sirven para conversar, no para medirte.","source":"Leer la encuesta amplia","title":"Elige un tipo de sangre","desc":"Sin test, cuenta ni datos personales. Tu elección se queda en este navegador."},
+  "profiles":{"A":{"short":"Organizado · considerado","title":"Tipo A en el folclore popular","summary":"Tradicionalmente se describe como organizado, considerado y prudente. Es un estereotipo cultural, no un resultado psicológico."},"B":{"short":"Creativo · independiente","title":"Tipo B en el folclore popular","summary":"Tradicionalmente se describe como creativo, independiente y espontáneo. Es un estereotipo cultural, no un resultado psicológico."},"O":{"short":"Seguro · sociable","title":"Tipo O en el folclore popular","summary":"Tradicionalmente se describe como seguro, sociable y decidido. Es un estereotipo cultural, no un resultado psicológico."},"AB":{"short":"Analítico · adaptable","title":"Tipo AB en el folclore popular","summary":"Tradicionalmente se describe como analítico, adaptable y difícil de clasificar. Es un estereotipo cultural, no un resultado psicológico."}},
+  "result":{"label":"Estereotipo tradicional","reflect_title":"Úsalo como punto de partida","reflect_body":"¿Qué palabras te resultan familiares, cuáles no y qué experiencias reales explican la diferencia? Tus ejemplos dicen más que una etiqueta.","evidence_title":"Comprobación de evidencia","evidence_body":"Los estudios no respaldan usar el grupo ABO para predecir carácter, relaciones, profesión o salud.","source_large":"Encuesta amplia","source_small":"Estudio menor y sus límites"},
+  "common":{"back":"Elegir otro"},
+  "share":{"button":"Compartir esta tarjeta cultural","title":"Tarjetas culturales del tipo de sangre","text":"Compara el folclore sobre personalidad y tipo de sangre con lo que halló la investigación.","success":"Compartido sin incluir el tipo que elegiste.","copied":"Enlace copiado sin incluir el tipo que elegiste.","error":"No se pudo compartir. Copia la dirección de la página."},
+  "related":{"title":"Continúa con una tarea real","reaction":"Tiempo de reacción","reaction_desc":"Mide cinco rondas","iq":"Reto de 10 acertijos","iq_desc":"Resuelve sin cronómetro","guide":"Guía con evidencia","guide_desc":"Cultura, estudios y límites"},
+  "footer":{"privacy":"Privacidad","home":"Inicio de DopaBrain"},
+  "accessibility":{"skip":"Saltar al contenido principal"}
 }

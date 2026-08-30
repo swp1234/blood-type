@@ -1,7 +1,7 @@
 {
-  "name": "Blood Type Personality Analysis",
-  "short_name": "Blood Type Test",
-  "description": "Explore blood-type personality folklore as entertainment, with reflection prompts and sharing features.",
+  "name": "Blood Type Culture Cards",
+  "short_name": "Blood Type Cards",
+  "description": "Compare popular blood-type personality folklore with research evidence.",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
@@ -22,13 +22,5 @@
       "purpose": "any"
     }
   ],
-  "categories": ["lifestyle", "entertainment"],
-  "screenshots": [
-    {
-      "src": "icon-192.svg",
-      "sizes": "192x192",
-      "type": "image/svg+xml",
-      "form_factor": "narrow"
-    }
-  ]
+  "categories": ["education", "entertainment"]
 }

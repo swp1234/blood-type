@@ -3,7 +3,8 @@
  * Enables offline functionality and caching
  */
 
-const CACHE_NAME = 'blood-type-v2';
+const CACHE_NAME = 'blood-type-culture-v3';
+const APP_ROOT = new URL('./', self.location.href);
 const ASSETS_TO_CACHE = [
     './',
     './index.html',
@@ -59,8 +60,8 @@ self.addEventListener('activate', event => {
 self.addEventListener('fetch', event => {
     if (event.request.method !== 'GET') return;
 
-    // Skip external requests (ads, analytics, etc.)
-    if (!event.request.url.startsWith(self.location.origin)) return;
+    const requestUrl = new URL(event.request.url);
+    if (requestUrl.origin !== self.location.origin || !requestUrl.pathname.startsWith(APP_ROOT.pathname)) return;
 
     event.respondWith(
         fetch(event.request)
