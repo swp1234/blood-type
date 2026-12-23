@@ -3,7 +3,7 @@
  * Enables offline functionality and caching
  */
 
-const CACHE_NAME = 'blood-type-culture-v5-fortune-theme';
+const CACHE_NAME = 'blood-type-culture-v6-fortune-theme';
 const APP_ROOT = new URL('./', self.location.href);
 const ASSETS_TO_CACHE = [
     './',
