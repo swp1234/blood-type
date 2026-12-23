@@ -46,7 +46,7 @@ self.addEventListener('activate', event => {
             .then(cacheNames => {
                 return Promise.all(
                     cacheNames.map(cacheName => {
-                        if (cacheName !== CACHE_NAME) {
+                        if ((cacheName.startsWith('blood-type-culture-') || cacheName.startsWith('blood-type-')) && cacheName !== CACHE_NAME) {
                             return caches.delete(cacheName);
                         }
                     })
