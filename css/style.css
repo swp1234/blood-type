@@ -58,3 +58,7 @@ footer{display:flex;justify-content:center;gap:.55rem;padding:0 1rem 2.5rem;colo
 footer a{color:inherit;min-height:44px;display:inline-flex;align-items:center;padding:0 .5rem;box-sizing:border-box}
 @media(max-width:560px){.hero{padding-top:2rem}.site-header,.shell{width:min(100% - 1.25rem,760px)}.panel,.related{border-radius:16px}.type-button{min-height:112px}.related-grid{grid-template-columns:1fr}.related-grid a{min-height:72px}.boundary{font-size:.9rem}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.type-button{transition:none}.app-loader span{animation:none}}
+
+[data-domain="fortune"] :is(.back-button, .back-button span, .boundary a) { color: var(--t-accent-ink) !important; min-height: 44px; }
+
+#back-button { min-height: 44px; }
