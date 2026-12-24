@@ -3,29 +3,30 @@
  * Enables offline functionality and caching
  */
 
-const CACHE_NAME = 'blood-type-culture-v6-fortune-theme';
+const CACHE_NAME = 'blood-type-culture-v7-label-free-play';
 const APP_ROOT = new URL('./', self.location.href);
 const ASSETS_TO_CACHE = [
     './',
     './index.html',
     './manifest.json',
-    './css/style.css',
-    './js/i18n.js',
-    './js/app.js',
+    './css/style.css?v=20261225',
+    './js/i18n.js?v=20261225',
+    './js/play.js?v=20261225',
+    './js/app.js?v=20261225',
     './icon-192.svg',
     './icon-512.svg',
-    './js/locales/ko.json',
-    './js/locales/en.json',
-    './js/locales/ja.json',
-    './js/locales/zh.json',
-    './js/locales/es.json',
-    './js/locales/pt.json',
-    './js/locales/id.json',
-    './js/locales/tr.json',
-    './js/locales/de.json',
-    './js/locales/fr.json',
-    './js/locales/hi.json',
-    './js/locales/ru.json'
+    './js/locales/ko.json?v=20261225',
+    './js/locales/en.json?v=20261225',
+    './js/locales/ja.json?v=20261225',
+    './js/locales/zh.json?v=20261225',
+    './js/locales/es.json?v=20261225',
+    './js/locales/pt.json?v=20261225',
+    './js/locales/id.json?v=20261225',
+    './js/locales/tr.json?v=20261225',
+    './js/locales/de.json?v=20261225',
+    './js/locales/fr.json?v=20261225',
+    './js/locales/hi.json?v=20261225',
+    './js/locales/ru.json?v=20261225'
 ];
 
 // Install event - cache assets

@@ -1,11 +1,157 @@
 {
   "meta":{"title":"Cartes culturelles des groupes sanguins | Folklore et preuves","description":"Explorez les stéréotypes A, B, O et AB tout en gardant les données scientifiques visibles."},
   "app":{"eyebrow":"Folklore culturel · pas un diagnostic","title":"Cartes culturelles des groupes sanguins","subtitle":"Découvrez le stéréotype connu, puis comparez-le aux données scientifiques."},
-  "selection":{"evidence_title":"Ce que dit la recherche","evidence_body":"Une enquête de plus de 10 000 personnes a conclu que le groupe sanguin expliquait moins de 0,3 % des différences de personnalité. Ces cartes lancent une conversation, elles ne vous mesurent pas.","source":"Lire la grande enquête","title":"Choisissez un groupe sanguin","desc":"Ni quiz, ni compte, ni données personnelles. Votre choix reste dans ce navigateur."},
+  "selection":{"evidence_title":"Ce que dit la recherche","evidence_body":"Une enquête de plus de 10 000 personnes a conclu que le groupe sanguin expliquait moins de 0,3 % des différences de personnalité. Ces cartes lancent une conversation, elles ne vous mesurent pas.","source":"Lire la grande enquête","title":"Choisissez un groupe sanguin","desc":"Touchez une carte, elle s'ouvre aussitôt. Ni compte ni données personnelles, et votre choix reste dans ce navigateur."},
   "profiles":{"A":{"short":"Organisé · attentionné","title":"Le type A dans le folklore populaire","summary":"Traditionnellement décrit comme organisé, attentionné et prudent. C'est un stéréotype culturel, pas un résultat psychologique."},"B":{"short":"Créatif · indépendant","title":"Le type B dans le folklore populaire","summary":"Traditionnellement décrit comme créatif, indépendant et spontané. C'est un stéréotype culturel, pas un résultat psychologique."},"O":{"short":"Sûr de soi · sociable","title":"Le type O dans le folklore populaire","summary":"Traditionnellement décrit comme sûr de soi, sociable et décidé. C'est un stéréotype culturel, pas un résultat psychologique."},"AB":{"short":"Analytique · adaptable","title":"Le type AB dans le folklore populaire","summary":"Traditionnellement décrit comme analytique, adaptable et difficile à classer. C'est un stéréotype culturel, pas un résultat psychologique."}},
   "result":{"label":"Stéréotype traditionnel","reflect_title":"Utilisez-le comme question","reflect_body":"Quels mots vous ressemblent, lesquels non, et quelles expériences réelles expliquent l'écart ? Les exemples sont plus utiles qu'une étiquette.","evidence_title":"Vérification des preuves","evidence_body":"Les études ne permettent pas d'utiliser le système ABO pour prédire le caractère, les relations, le métier ou la santé.","source_large":"Grande enquête","source_small":"Étude plus petite et limites"},
   "common":{"back":"Choisir un autre groupe"},
   "share":{"button":"Partager cette carte culturelle","title":"Cartes culturelles des groupes sanguins","text":"Comparez le folklore sur le groupe sanguin aux résultats réels de la recherche.","success":"Partagé sans inclure votre groupe choisi.","copied":"Lien copié sans inclure votre groupe choisi.","error":"Partage indisponible. Copiez l'adresse de la page."},
   "related":{"title":"Continuer avec une tâche réelle","reaction":"Temps de réaction","reaction_desc":"Mesurer cinq manches","iq":"Défi de 10 énigmes","iq_desc":"Résoudre sans chrono","guide":"Guide des preuves","guide_desc":"Culture, études et limites"},
-  "footer":{"privacy":"Confidentialité","home":"Accueil DopaBrain"},"accessibility":{"skip":"Aller au contenu principal"}
+  "footer":{"privacy":"Confidentialité","home":"Accueil DopaBrain"},"accessibility":{"skip":"Aller au contenu principal"},
+  "play": {
+    "title": "Les descriptions par groupe sanguin, sans l'étiquette",
+    "desc": "Voici des phrases souvent dites sur chaque groupe sanguin, mais sans le nom du groupe. Choisissez celles qui vous ressemblent, puis découvrez de quel groupe elles parlaient.",
+    "meta": "12 phrases · une minute environ",
+    "start": "Choisir sans étiquette",
+    "prompt": "Cette phrase vous ressemble ?",
+    "yes": "Ça me ressemble",
+    "no": "Pas vraiment moi",
+    "prev": "Phrase précédente",
+    "ownTitle": "Pour finir, quel est votre groupe sanguin ?",
+    "ownDesc": "Sert seulement à comparer avec vos choix. Rien n'est enregistré ni envoyé.",
+    "ownUnknown": "Je ne sais pas",
+    "ownDeclined": "Je préfère ne pas le dire",
+    "mine": "Votre groupe",
+    "label": "Vos choix, sans étiquette",
+    "again": "Choisir à nouveau",
+    "share": "Partager ce jeu",
+    "shareText": "12 phrases sur le caractère et le groupe sanguin, sans étiquette. Lesquelles vous ressemblent ?",
+    "limit": "Beaucoup de points communs ne prouvent pas que la théorie est vraie. Dans une enquête auprès de plus de 10 000 personnes, le groupe sanguin expliquait moins de 0,3 % des différences de personnalité.",
+    "story": {
+      "A": "Ce qu'on dit du type A",
+      "B": "Ce qu'on dit du type B",
+      "O": "Ce qu'on dit du type O",
+      "AB": "Ce qu'on dit du type AB"
+    },
+    "type": {
+      "A": "Type A",
+      "B": "Type B",
+      "O": "Type O",
+      "AB": "Type AB"
+    },
+    "count": {
+      "0": "0 sur 3",
+      "1": "1 sur 3",
+      "2": "2 sur 3",
+      "3": "3 sur 3"
+    },
+    "s": {
+      "O1": "Avec les gens que je rencontre, c'est souvent moi qui parle en premier.",
+      "A1": "Tant qu'il n'y a pas de plan, j'ai du mal à me détendre.",
+      "AB1": "Même quand quelque chose me blesse, je cherche d'abord la raison.",
+      "B1": "Quand une chose m'attire, je commence par elle.",
+      "A3": "Avant de parler, je repense à la façon dont ça va sonner.",
+      "O2": "Quand un groupe n'arrive pas à choisir, c'est moi qui tranche.",
+      "B3": "Je pars dans mes pensées et j'en reviens avec des idées bizarres.",
+      "AB2": "On dirait que je change de personnalité selon les gens avec qui je suis.",
+      "A2": "Je fais attention à ne déranger personne.",
+      "O3": "Même si je ne l'ai jamais fait, je me dis que ça ira.",
+      "AB3": "Quand les plans changent, je m'adapte vite.",
+      "B2": "Même si les autres ne sont pas d'accord, je fais à ma façon."
+    },
+    "why": {
+      "O1": "Presque tout le monde a déjà abordé un inconnu. Les jours où l'on n'a pas osé reviennent moins facilement en mémoire.",
+      "A1": "Avant un examen ou un voyage, beaucoup de gens font un plan. Pensez à une semaine comme celle-là et la phrase colle.",
+      "AB1": "Une fois la colère passée, c'est le moment où l'on a raisonné qui revient d'abord.",
+      "B1": "Pensez à un jour où une chose que vous adorez était juste devant vous. Presque tout le monde dirait oui.",
+      "A3": "Face à quelqu'un d'intimidant, ou pour demander un service, chacun choisit ses mots.",
+      "O2": "En comptant les petites choses, comme l'endroit où déjeuner, presque tout le monde a déjà tranché.",
+      "B3": "On ne voit pas dans la tête des autres, alors on croit être seul à avoir des idées bizarres.",
+      "AB2": "Peu de gens sont les mêmes à la maison et au travail, donc beaucoup se reconnaissent ici.",
+      "A2": "Presque personne ne dit que déranger lui est égal. C'est une qualité agréable à s'attribuer, donc facile à choisir.",
+      "O3": "Quand on repense à une réussite, on a l'impression de l'avoir toujours su.",
+      "AB3": "Quand les plans changent, on finit par s'adapter, de gré ou de force. C'est ce qui reste en mémoire.",
+      "B2": "Une seule décision prise par vous-même suffit pour que la phrase colle. Les fois où vous avez cédé ne comptent pas."
+    },
+    "head": {
+      "A": "Vos choix rejoignent surtout ce qu'on dit du type A",
+      "B": "Vos choix rejoignent surtout ce qu'on dit du type B",
+      "O": "Vos choix rejoignent surtout ce qu'on dit du type O",
+      "AB": "Vos choix rejoignent surtout ce qu'on dit du type AB",
+      "tie": "Deux groupes sont à égalité",
+      "spread": "Vos choix ne se regroupent nulle part",
+      "few": "Vous n'avez presque rien choisi",
+      "none": "Vous n'avez choisi aucune phrase",
+      "many": "Presque toutes les phrases vous ressemblent"
+    },
+    "body": {
+      "same": "Et c'est votre groupe. Mais même sans étiquette, l'un des quatre finit souvent en tête, et c'est parfois le vôtre par hasard.",
+      "other": "Ce n'est pourtant pas votre groupe. Sans l'étiquette, la description d'un autre groupe vous a semblé plus proche de vous.",
+      "open": "Nous n'avons pas comparé avec votre groupe sanguin. Cela veut seulement dire que, sans voir d'étiquette, vous avez choisi le plus de phrases ici.",
+      "tie": "Vous avez choisi autant de phrases dans les deux, donc aucun ne l'emporte. Même si l'un d'eux est le vôtre, l'autre convenait tout aussi bien.",
+      "spread": "Au moins trois groupes se partagent la première place. Si une seule description vous convenait, vos choix ne seraient pas aussi dispersés.",
+      "few": "Vous n'avez choisi qu'une ou deux phrases sur douze. C'est trop peu pour vous rapprocher d'un groupe. Ces descriptions sont presque toutes passées à côté de vous.",
+      "none": "Aucune des douze phrases ne vous ressemblait. Ce qu'on dit des quatre groupes est passé à côté.",
+      "many": "Vous avez choisi au moins dix phrases sur douze. Si presque tout ce qu'on dit des quatre groupes convient à une seule personne, ces phrases ne peuvent pas classer les gens en quatre."
+    },
+    "margin": {
+      "clear": "C'est au moins deux phrases de plus que le deuxième.",
+      "narrow": "L'écart avec le deuxième est d'une phrase. Un seul choix différent, et il y aurait égalité."
+    },
+    "pair": {
+      "A_B": "Vous avez choisi des phrases où l'on prévoit et des phrases où l'on suit ses envies. On est plus près de tout préparer, puis de laisser l'envie choisir la direction.",
+      "A_O": "Vous avez choisi des phrases où l'on prévoit et des phrases où l'on se lance en premier. On est plus près de passer devant après un coup d'œil autour de soi.",
+      "A_AB": "Vous avez choisi des phrases où l'on prévoit et des phrases où l'on jauge la situation. On est plus près de tout ranger dans sa tête avant de bouger.",
+      "B_O": "Vous avez choisi des phrases où l'on suit ses envies et des phrases où l'on se lance en premier. On est plus près d'agir d'abord et de peser ensuite.",
+      "B_AB": "Vous avez choisi des phrases où l'on suit ses envies et des phrases où l'on jauge la situation. On est plus près de faire ce qui vous plaît, si la raison vous convainc.",
+      "O_AB": "Vous avez choisi des phrases où l'on se lance en premier et des phrases où l'on jauge la situation. On est plus près de passer devant, puis de changer de méthode quand la situation change."
+    },
+    "solo": {
+      "A": "Tout ce que vous avez choisi parle de prévoir. Vous avez laissé de côté les phrases où l'on suit ses envies ou où l'on se lance en premier.",
+      "B": "Tout ce que vous avez choisi parle de suivre ses envies. Vous avez laissé de côté les phrases où l'on prévoit ou où l'on jauge la situation.",
+      "O": "Tout ce que vous avez choisi parle de se lancer en premier. Vous avez laissé de côté les phrases prudentes et celles où l'on jauge la situation.",
+      "AB": "Tout ce que vous avez choisi parle de jauger la situation. Vous avez laissé de côté les phrases où l'on se lance en premier ou où l'on suit ses envies."
+    },
+    "clash": {
+      "A1_B1": "Il vous faut un plan pour vous détendre, mais ce qui vous attire passe d'abord. Le plan sert peut-être aux obligations, et l'élan à ce que vous aimez.",
+      "A3_O1": "Vous vous demandez comment ça va sonner, et vous parlez quand même en premier. Ce n'est peut-être pas l'absence d'inquiétude, mais le fait d'y aller avec elle.",
+      "A2_B2": "Vous évitez de déranger, mais vous gardez votre façon de faire. Vous séparez peut-être ce qui touche les autres de ce qui ne dépend que de vous.",
+      "AB1_O3": "Vous cherchez la raison, mais vous pensez que la nouveauté ira bien. Vous démarrez peut-être avec optimisme et raisonnez quand ça coince.",
+      "A1_AB3": "Il vous faut un plan pour vous détendre, mais vous vous adaptez vite s'il change. Ce qui rassure est peut-être d'avoir un plan, pas de le suivre.",
+      "none": "Aucune paire de phrases ne se contredit nettement dans vos choix. On croirait entendre une seule personne parler."
+    },
+    "own": {
+      "0": "Vous n'avez rien choisi dans ce qu'on dit de votre groupe. Est-ce que l'étiquette aurait changé quelque chose ?",
+      "1": "Vous n'avez choisi qu'une phrase sur votre groupe. Il y a plus de ratés que de réussites.",
+      "2": "Vous avez choisi deux phrases sur votre groupe. Une est tombée à côté.",
+      "3": "Vous avez choisi les trois phrases sur votre groupe, et sans voir l'étiquette.",
+      "unknown": "Ne pas connaître son groupe n'est pas un problème. Ce que disent vos choix reste pareil.",
+      "declined": "Vous n'avez pas donné votre groupe, donc nous avons sauté la comparaison. Vous pouvez regarder les nombres ci-dessus et comparer dans votre tête."
+    },
+    "reach": {
+      "1": "Vous n'avez choisi que des phrases sur un seul groupe. Pourtant, des gens de n'importe quel groupe pourraient choisir celles-ci. Elles ne disent pas quand, alors le lecteur ajoute une scène qui convient.",
+      "2": "Vous avez un seul groupe sanguin, mais vos phrases viennent de deux. Elles ne disent ni quand ni avec qui, alors la scène qui convient, c'est vous qui l'ajoutez.",
+      "3": "Vous avez un seul groupe sanguin, mais vos phrases viennent de trois. Une phrase qui ne dit pas quand trouve facilement sa place dans les souvenirs de beaucoup de gens.",
+      "4": "Vous avez un seul groupe sanguin, mais vos phrases viennent des quatre. Des phrases aussi larges paraissent personnelles à presque tous ceux qui les lisent."
+    },
+    "try": {
+      "same": "Lisez seulement vos phrases à quelqu'un qui ne connaît pas votre groupe et demandez-lui de deviner. S'il en donne un autre, demandez-lui pourquoi.",
+      "other": "La prochaine fois qu'on vous demande votre groupe, faites deviner d'abord. Écoutez si les raisons ressemblent à vos phrases du jour.",
+      "open": "Lisez une de vos phrases à quelqu'un et demandez si c'est vrai pour lui aussi. Ne parlez de groupe sanguin qu'après sa réponse.",
+      "mixed": "Prenez une phrase de chaque groupe à égalité et cherchez un vrai moment de la semaine dernière. Celle qui a son moment parle de vous.",
+      "few": "Au lieu d'une description toute faite, écrivez une phrase sur vous. Elle doit dire quand, et avec qui.",
+      "many": "Ajoutez « en réunion » ou « avec ma famille » à une de vos phrases et relisez-la. Ne gardez que celles qui tiennent encore."
+    },
+    "h": {
+      "count": "D'où viennent vos phrases",
+      "own": "Comparaison avec votre groupe",
+      "hit": "Choisies",
+      "miss": "Non choisies",
+      "clash": "Ce que vos phrases disent ensemble",
+      "why": "Pourquoi plusieurs groupes vous vont-ils à la fois ?",
+      "sources": "Voir l'origine de chaque phrase",
+      "try": "À essayer"
+    },
+    "toCards": "Voir les cartes des groupes sanguins"
+  }
 }

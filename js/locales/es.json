@@ -1,12 +1,158 @@
 {
   "meta":{"title":"Tarjetas culturales del tipo de sangre | Folclore y evidencia","description":"Explora los estereotipos de A, B, O y AB sin perder de vista la evidencia científica."},
   "app":{"eyebrow":"Folclore cultural · no es un diagnóstico","title":"Tarjetas culturales del tipo de sangre","subtitle":"Mira el estereotipo conocido y compáralo con la evidencia."},
-  "selection":{"evidence_title":"Qué dice la investigación","evidence_body":"Una encuesta con más de 10.000 personas halló que el tipo de sangre explicaba menos del 0,3 % de las diferencias de personalidad. Estas tarjetas sirven para conversar, no para medirte.","source":"Leer la encuesta amplia","title":"Elige un tipo de sangre","desc":"Sin test, cuenta ni datos personales. Tu elección se queda en este navegador."},
+  "selection":{"evidence_title":"Qué dice la investigación","evidence_body":"Una encuesta con más de 10.000 personas halló que el tipo de sangre explicaba menos del 0,3 % de las diferencias de personalidad. Estas tarjetas sirven para conversar, no para medirte.","source":"Leer la encuesta amplia","title":"Elige un tipo de sangre","desc":"Toca una tarjeta y se abre al momento. Sin cuenta ni datos personales; tu elección se queda en este navegador."},
   "profiles":{"A":{"short":"Organizado · considerado","title":"Tipo A en el folclore popular","summary":"Tradicionalmente se describe como organizado, considerado y prudente. Es un estereotipo cultural, no un resultado psicológico."},"B":{"short":"Creativo · independiente","title":"Tipo B en el folclore popular","summary":"Tradicionalmente se describe como creativo, independiente y espontáneo. Es un estereotipo cultural, no un resultado psicológico."},"O":{"short":"Seguro · sociable","title":"Tipo O en el folclore popular","summary":"Tradicionalmente se describe como seguro, sociable y decidido. Es un estereotipo cultural, no un resultado psicológico."},"AB":{"short":"Analítico · adaptable","title":"Tipo AB en el folclore popular","summary":"Tradicionalmente se describe como analítico, adaptable y difícil de clasificar. Es un estereotipo cultural, no un resultado psicológico."}},
   "result":{"label":"Estereotipo tradicional","reflect_title":"Úsalo como punto de partida","reflect_body":"¿Qué palabras te resultan familiares, cuáles no y qué experiencias reales explican la diferencia? Tus ejemplos dicen más que una etiqueta.","evidence_title":"Comprobación de evidencia","evidence_body":"Los estudios no respaldan usar el grupo ABO para predecir carácter, relaciones, profesión o salud.","source_large":"Encuesta amplia","source_small":"Estudio menor y sus límites"},
   "common":{"back":"Elegir otro"},
   "share":{"button":"Compartir esta tarjeta cultural","title":"Tarjetas culturales del tipo de sangre","text":"Compara el folclore sobre personalidad y tipo de sangre con lo que halló la investigación.","success":"Compartido sin incluir el tipo que elegiste.","copied":"Enlace copiado sin incluir el tipo que elegiste.","error":"No se pudo compartir. Copia la dirección de la página."},
   "related":{"title":"Continúa con una tarea real","reaction":"Tiempo de reacción","reaction_desc":"Mide cinco rondas","iq":"Reto de 10 acertijos","iq_desc":"Resuelve sin cronómetro","guide":"Guía con evidencia","guide_desc":"Cultura, estudios y límites"},
   "footer":{"privacy":"Privacidad","home":"Inicio de DopaBrain"},
-  "accessibility":{"skip":"Saltar al contenido principal"}
+  "accessibility":{"skip":"Saltar al contenido principal"},
+  "play": {
+    "title": "Descripciones por tipo de sangre, sin la etiqueta",
+    "desc": "Son frases que suelen decirse de cada tipo de sangre, pero sin el nombre del tipo. Elige las que van contigo y verás de qué tipo hablaba cada una.",
+    "meta": "12 frases · un minuto más o menos",
+    "start": "Elegir sin etiquetas",
+    "prompt": "¿Esta frase va contigo?",
+    "yes": "Va conmigo",
+    "no": "No va conmigo",
+    "prev": "Frase anterior",
+    "ownTitle": "Por último, ¿cuál es tu tipo de sangre?",
+    "ownDesc": "Solo se usa para compararlo con tus frases. No se guarda ni se envía.",
+    "ownUnknown": "No lo sé",
+    "ownDeclined": "Prefiero no decirlo",
+    "mine": "Tu tipo",
+    "label": "Lo que elegiste sin etiquetas",
+    "again": "Elegir otra vez",
+    "share": "Compartir este juego",
+    "shareText": "12 frases sobre el carácter según el tipo de sangre, sin etiqueta. ¿Cuáles van contigo?",
+    "limit": "Que coincida mucho no significa que la teoría sea cierta. En una encuesta con más de 10.000 personas, el tipo de sangre explicó menos del 0,3 % de las diferencias de personalidad.",
+    "story": {
+      "A": "Lo que se dice del tipo A",
+      "B": "Lo que se dice del tipo B",
+      "O": "Lo que se dice del tipo O",
+      "AB": "Lo que se dice del tipo AB"
+    },
+    "type": {
+      "A": "Tipo A",
+      "B": "Tipo B",
+      "O": "Tipo O",
+      "AB": "Tipo AB"
+    },
+    "count": {
+      "0": "0 de 3",
+      "1": "1 de 3",
+      "2": "2 de 3",
+      "3": "3 de 3"
+    },
+    "s": {
+      "O1": "Suelo ser quien le habla primero a alguien que acaba de conocer.",
+      "A1": "Hasta que no hay un plan, no me relajo.",
+      "AB1": "Incluso con un disgusto, primero busco el motivo.",
+      "B1": "Si algo me atrapa, lo hago antes que lo demás.",
+      "A3": "Antes de hablar, pienso otra vez en cómo va a sonar.",
+      "O2": "Cuando un grupo no se decide, decido yo.",
+      "B3": "Me distraigo y vuelvo con ideas raras.",
+      "AB2": "Parezco otra persona según con quién esté.",
+      "A2": "Tengo cuidado de no molestar a nadie.",
+      "O3": "Aunque nunca lo haya hecho, doy por hecho que saldrá bien.",
+      "AB3": "Si cambian los planes, me adapto rápido.",
+      "B2": "Aunque los demás piensen distinto, lo hago a mi manera."
+    },
+    "why": {
+      "O1": "Casi todo el mundo ha hablado alguna vez con un desconocido. Los días en que no te atreviste cuesta más recordarlos.",
+      "A1": "Antes de un examen o un viaje, mucha gente busca un plan. Si piensas en una semana así, la frase encaja.",
+      "AB1": "Cuando ya se pasó el enfado, lo primero que recuerdas es la parte en que razonaste.",
+      "B1": "Piensa en un día con algo que te encanta delante. Casi cualquiera diría que sí.",
+      "A3": "Ante alguien que impone, o al pedir un favor, cualquiera mide sus palabras.",
+      "O2": "Si cuentas cosas pequeñas, como dónde comer, hay poca gente que nunca haya decidido.",
+      "B3": "No puedes ver la cabeza de los demás, así que las ideas raras parecen solo tuyas.",
+      "AB2": "Poca gente es igual en casa y en el trabajo, por eso muchos se ven en esta frase.",
+      "A2": "Casi nadie dice que le da igual molestar. Es algo bonito que decir de uno mismo, y por eso se elige fácil.",
+      "O3": "Al recordar algo que salió bien, parece que lo sabías desde el principio.",
+      "AB3": "Si cambian los planes acabas adaptándote, te guste o no. Y eso es lo que se recuerda.",
+      "B2": "Basta con recordar una sola decisión propia para que encaje. Las veces que cediste no se cuentan."
+    },
+    "head": {
+      "A": "Coincides más con lo que se dice del tipo A",
+      "B": "Coincides más con lo que se dice del tipo B",
+      "O": "Coincides más con lo que se dice del tipo O",
+      "AB": "Coincides más con lo que se dice del tipo AB",
+      "tie": "Dos tipos quedaron empatados",
+      "spread": "Tus frases no se juntaron en un solo sitio",
+      "few": "Casi no elegiste nada",
+      "none": "No elegiste ninguna frase",
+      "many": "Dijiste que casi todas van contigo"
+    },
+    "body": {
+      "same": "Y es tu tipo. Pero, aun sin etiquetas, uno de los cuatro suele quedar primero, y a veces resulta ser el tuyo.",
+      "other": "Pero no es tu tipo. Sin la etiqueta delante, la descripción de otro tipo te sonó más a ti.",
+      "open": "No lo comparamos con tu tipo de sangre. Solo quiere decir que, sin ver etiquetas, elegiste más frases de este tipo.",
+      "tie": "Elegiste la misma cantidad de los dos, así que no hay un único ganador. Aunque uno sea tu tipo, el otro encajó igual de bien.",
+      "spread": "Tres o más tipos comparten el primer puesto. Si solo te describiera uno, tus frases no se habrían repartido así.",
+      "few": "Elegiste solo una o dos de las doce frases. Es poco para decir que te acercas a algún tipo. Estas descripciones casi no dieron contigo.",
+      "none": "Ninguna de las doce frases te sonó a ti. Lo que se dice de los cuatro tipos pasó de largo.",
+      "many": "Elegiste diez o más de las doce frases. Si casi todo lo que se dice de los cuatro tipos le va a una misma persona, estas frases no sirven para separar a la gente en cuatro grupos."
+    },
+    "margin": {
+      "clear": "Elegiste al menos dos frases más que del segundo.",
+      "narrow": "Le saca una sola frase al segundo. Con una elección distinta, habrían empatado."
+    },
+    "pair": {
+      "A_B": "Elegiste frases de mirar antes y frases de seguir lo que te atrae. Se acerca más a dejarlo todo preparado y que las ganas elijan el rumbo.",
+      "A_O": "Elegiste frases de mirar antes y frases de dar el primer paso. Se acerca más a ponerte delante después de echar un vistazo.",
+      "A_AB": "Elegiste frases de mirar antes y frases de medir la situación. Se acerca más a ordenar las cosas en la cabeza antes de moverte.",
+      "B_O": "Elegiste frases de seguir lo que te atrae y frases de dar el primer paso. Se acerca más a moverte primero y sopesarlo después.",
+      "B_AB": "Elegiste frases de seguir lo que te atrae y frases de medir la situación. Se acerca más a hacer lo que quieres, siempre que el motivo te convenza.",
+      "O_AB": "Elegiste frases de dar el primer paso y frases de medir la situación. Se acerca más a ir delante y cambiar de método cuando cambia la situación."
+    },
+    "solo": {
+      "A": "Todo lo que elegiste habla de mirar antes. Dejaste fuera las frases de seguir lo que te atrae o de dar el primer paso.",
+      "B": "Todo lo que elegiste habla de seguir lo que te atrae. Dejaste fuera las frases de mirar antes o de medir la situación.",
+      "O": "Todo lo que elegiste habla de dar el primer paso. Dejaste fuera las frases de ir con cuidado o de medir la situación.",
+      "AB": "Todo lo que elegiste habla de medir la situación. Dejaste fuera las frases de dar el primer paso o de seguir lo que te atrae."
+    },
+    "clash": {
+      "A1_B1": "Necesitas un plan para relajarte, pero lo que te atrapa va primero. Quizá el plan sea para las obligaciones y el impulso para lo que te gusta.",
+      "A3_O1": "Te preocupa cómo vas a sonar y aun así hablas primero. Quizá no es que no te preocupe, sino que te acercas igual.",
+      "A2_B2": "Cuidas de no molestar, pero mantienes tu manera. Quizá separas lo que afecta a otros de lo que te toca decidir a ti.",
+      "AB1_O3": "Buscas el motivo, pero crees que lo nuevo saldrá bien. Quizá empiezas con optimismo y razonas cuando algo falla.",
+      "A1_AB3": "Necesitas un plan para relajarte, pero te adaptas rápido si cambia. Quizá lo que te calma es tener un plan, no cumplirlo.",
+      "none": "Entre tus frases no hay ninguna pareja que choque de forma clara. Se leen como si hablara una sola persona."
+    },
+    "own": {
+      "0": "No elegiste nada de lo que se dice de tu tipo. ¿Habría cambiado con la etiqueta puesta?",
+      "1": "Elegiste una sola frase de tu tipo. Falló más de lo que acertó.",
+      "2": "Elegiste dos frases de tu tipo. Una falló.",
+      "3": "Elegiste las tres frases de tu tipo, y sin ver la etiqueta.",
+      "unknown": "No pasa nada si no sabes tu tipo. Lo que dicen tus frases es lo mismo.",
+      "declined": "No dijiste tu tipo, así que saltamos la comparación. Puedes mirar los números de arriba y compararlos mentalmente."
+    },
+    "reach": {
+      "1": "Elegiste frases de un solo tipo. Aun así, gente de cualquier tipo podría elegir las de abajo. No dicen cuándo, y quien lee pone una escena que encaja.",
+      "2": "Tienes un solo tipo de sangre, pero elegiste frases de dos. No dicen cuándo ni con quién, así que la escena la pones tú.",
+      "3": "Tienes un solo tipo de sangre, pero elegiste frases de tres. Una frase que no dice cuándo entra con facilidad en los recuerdos de mucha gente.",
+      "4": "Tienes un solo tipo de sangre, pero elegiste frases de los cuatro. Lo que se escribe tan amplio le suena personal a casi cualquiera."
+    },
+    "try": {
+      "same": "Lee solo tus frases a alguien que no sepa tu tipo y pídele que lo adivine. Si dice otro, pregúntale por qué.",
+      "other": "La próxima vez que te pregunten tu tipo, pide que lo adivinen primero. Fíjate en si sus motivos se parecen a tus frases de hoy.",
+      "open": "Lee una de tus frases a alguien y pregúntale si también le pasa. Habla de tipos de sangre solo después de la respuesta.",
+      "mixed": "Toma una frase de cada tipo empatado y busca un momento real de la semana pasada. La que tenga momento habla de ti.",
+      "few": "En vez de descripciones hechas, escribe una frase sobre ti. Que diga cuándo y con quién.",
+      "many": "Añade «en las reuniones» o «con mi familia» a una de tus frases y vuelve a leerla. Quédate solo con las que sigan siendo ciertas."
+    },
+    "h": {
+      "count": "De dónde vienen tus frases",
+      "own": "Comparado con lo que se dice de tu tipo",
+      "hit": "Elegiste",
+      "miss": "No elegiste",
+      "clash": "Qué dicen tus frases juntas",
+      "why": "¿Por qué encajan varios tipos a la vez?",
+      "sources": "Ver el origen de cada frase",
+      "try": "Prueba esto"
+    },
+    "toCards": "Ver las tarjetas de cada tipo"
+  }
 }

@@ -1,11 +1,157 @@
 {
   "meta":{"title":"Kartu Budaya Golongan Darah | Cerita populer dan bukti","description":"Jelajahi stereotip A, B, O, dan AB sambil tetap melihat bukti ilmiahnya."},
   "app":{"eyebrow":"Cerita budaya · bukan diagnosis","title":"Kartu Budaya Golongan Darah","subtitle":"Lihat stereotip yang dikenal, lalu bandingkan dengan buktinya."},
-  "selection":{"evidence_title":"Apa kata penelitian","evidence_body":"Survei terhadap lebih dari 10.000 orang menemukan bahwa golongan darah menjelaskan kurang dari 0,3% perbedaan kepribadian. Kartu ini adalah bahan percakapan, bukan pengukuran diri.","source":"Baca survei besar","title":"Pilih golongan darah","desc":"Tanpa kuis, akun, atau data pribadi. Pilihanmu hanya digunakan di browser ini."},
+  "selection":{"evidence_title":"Apa kata penelitian","evidence_body":"Survei terhadap lebih dari 10.000 orang menemukan bahwa golongan darah menjelaskan kurang dari 0,3% perbedaan kepribadian. Kartu ini adalah bahan percakapan, bukan pengukuran diri.","source":"Baca survei besar","title":"Pilih golongan darah","desc":"Ketuk satu kartu dan langsung terbuka. Tanpa akun atau data pribadi, dan pilihanmu hanya digunakan di browser ini."},
   "profiles":{"A":{"short":"Teratur · perhatian","title":"Tipe A dalam cerita populer","summary":"Secara tradisional digambarkan teratur, perhatian, dan berhati-hati. Ini stereotip budaya, bukan hasil kepribadian."},"B":{"short":"Kreatif · mandiri","title":"Tipe B dalam cerita populer","summary":"Secara tradisional digambarkan kreatif, mandiri, dan spontan. Ini stereotip budaya, bukan hasil kepribadian."},"O":{"short":"Percaya diri · sosial","title":"Tipe O dalam cerita populer","summary":"Secara tradisional digambarkan percaya diri, sosial, dan tegas. Ini stereotip budaya, bukan hasil kepribadian."},"AB":{"short":"Analitis · adaptif","title":"Tipe AB dalam cerita populer","summary":"Secara tradisional digambarkan analitis, adaptif, dan sulit dikelompokkan. Ini stereotip budaya, bukan hasil kepribadian."}},
   "result":{"label":"Stereotip tradisional","reflect_title":"Gunakan sebagai pertanyaan","reflect_body":"Kata mana yang terasa akrab, mana yang tidak, dan pengalaman nyata apa yang menjelaskan perbedaannya? Contoh lebih berguna daripada label.","evidence_title":"Periksa bukti","evidence_body":"Penelitian tidak mendukung penggunaan ABO untuk memprediksi karakter, hubungan, karier, atau kesehatan.","source_large":"Survei besar","source_small":"Studi kecil dan batasannya"},
   "common":{"back":"Pilih yang lain"},
   "share":{"button":"Bagikan kartu budaya","title":"Kartu Budaya Golongan Darah","text":"Bandingkan cerita kepribadian golongan darah dengan temuan penelitian.","success":"Dibagikan tanpa menyertakan pilihanmu.","copied":"Tautan disalin tanpa menyertakan pilihanmu.","error":"Tidak dapat membagikan. Salin alamat halaman."},
   "related":{"title":"Lanjutkan dengan tugas nyata","reaction":"Waktu reaksi","reaction_desc":"Ukur lima ronde","iq":"Tantangan 10 teka-teki","iq_desc":"Selesaikan tanpa waktu","guide":"Panduan bukti","guide_desc":"Budaya, studi, dan batasan"},
-  "footer":{"privacy":"Privasi","home":"Beranda DopaBrain"},"accessibility":{"skip":"Lewati ke konten utama"}
+  "footer":{"privacy":"Privasi","home":"Beranda DopaBrain"},"accessibility":{"skip":"Lewati ke konten utama"},
+  "play": {
+    "title": "Deskripsi golongan darah tanpa label",
+    "desc": "Ini kalimat yang sering dikatakan tentang sifat tiap golongan darah, tetapi nama golongannya dihapus. Pilih yang cocok denganmu, lalu lihat kalimat itu sebenarnya tentang golongan apa.",
+    "meta": "12 kalimat · sekitar satu menit",
+    "start": "Pilih tanpa label",
+    "prompt": "Apakah kalimat ini cocok denganmu?",
+    "yes": "Cocok denganku",
+    "no": "Bukan aku",
+    "prev": "Kalimat sebelumnya",
+    "ownTitle": "Terakhir, apa golongan darahmu?",
+    "ownDesc": "Hanya untuk dibandingkan dengan pilihanmu. Tidak disimpan dan tidak dikirim.",
+    "ownUnknown": "Tidak tahu",
+    "ownDeclined": "Tidak mau bilang",
+    "mine": "Golonganmu",
+    "label": "Pilihanmu tanpa label",
+    "again": "Pilih lagi",
+    "share": "Bagikan permainan ini",
+    "shareText": "12 kalimat tentang sifat dan golongan darah, tanpa label. Mana yang cocok denganmu?",
+    "limit": "Banyak yang cocok bukan berarti teori golongan darah itu benar. Dalam survei terhadap lebih dari 10.000 orang, golongan darah menjelaskan kurang dari 0,3% perbedaan kepribadian.",
+    "story": {
+      "A": "Cerita golongan A",
+      "B": "Cerita golongan B",
+      "O": "Cerita golongan O",
+      "AB": "Cerita golongan AB"
+    },
+    "type": {
+      "A": "Golongan A",
+      "B": "Golongan B",
+      "O": "Golongan O",
+      "AB": "Golongan AB"
+    },
+    "count": {
+      "0": "0 dari 3",
+      "1": "1 dari 3",
+      "2": "2 dari 3",
+      "3": "3 dari 3"
+    },
+    "s": {
+      "O1": "Aku sering lebih dulu mengajak bicara orang yang baru kukenal.",
+      "A1": "Aku baru tenang kalau sudah ada rencana.",
+      "AB1": "Saat kesal pun, aku mencari alasannya dulu.",
+      "B1": "Kalau ada yang menarik, itu yang kukerjakan dulu.",
+      "A3": "Sebelum bicara, aku memikirkan lagi bagaimana kedengarannya.",
+      "O2": "Kalau semua bingung memilih, aku yang memutuskan.",
+      "B3": "Saat melamun, aku sering dapat ide yang aneh.",
+      "AB2": "Aku tampak seperti orang yang berbeda, tergantung sedang bersama siapa.",
+      "A2": "Aku berhati-hati supaya tidak merepotkan orang.",
+      "O3": "Walau belum pernah mencoba, aku merasa pasti bisa.",
+      "AB3": "Kalau rencana berubah, aku cepat menyesuaikan diri.",
+      "B2": "Walau orang lain tidak sependapat, aku tetap memakai caraku."
+    },
+    "why": {
+      "O1": "Hampir semua orang pernah beberapa kali menyapa orang asing. Hari-hari ketika kita diam lebih sulit diingat.",
+      "A1": "Menjelang ujian atau perjalanan, banyak orang membuat rencana. Ingat minggu seperti itu, dan kalimat ini terasa pas.",
+      "AB1": "Setelah marahnya reda, yang teringat lebih dulu adalah bagian saat kita berpikir jernih.",
+      "B1": "Bayangkan hari ketika hal yang kamu suka ada di depan mata. Kebanyakan orang akan mengangguk.",
+      "A3": "Di depan orang yang disegani, atau saat minta tolong, siapa pun memilih kata-katanya.",
+      "O2": "Kalau hal kecil seperti tempat makan siang ikut dihitung, jarang ada orang yang belum pernah memutuskan.",
+      "B3": "Isi kepala orang lain tidak terlihat, jadi ide aneh terasa seperti milik kita sendiri saja.",
+      "AB2": "Jarang ada orang yang persis sama di rumah dan di tempat kerja, jadi banyak yang merasa kalimat ini tentang dirinya.",
+      "A2": "Jarang ada yang mengaku tidak peduli merepotkan orang. Kalimat ini terdengar baik, jadi mudah dipilih.",
+      "O3": "Saat mengingat hal yang berhasil, rasanya kita sudah tahu sejak awal.",
+      "AB3": "Kalau rencana berubah, suka atau tidak, akhirnya kita menyesuaikan diri. Itulah yang tertinggal di ingatan.",
+      "B2": "Cukup ingat satu keputusan sendiri, kalimat ini sudah terasa pas. Saat kita mengikuti orang lain tidak ikut dihitung."
+    },
+    "head": {
+      "A": "Pilihanmu paling banyak sama dengan cerita golongan A",
+      "B": "Pilihanmu paling banyak sama dengan cerita golongan B",
+      "O": "Pilihanmu paling banyak sama dengan cerita golongan O",
+      "AB": "Pilihanmu paling banyak sama dengan cerita golongan AB",
+      "tie": "Dua cerita sama banyak",
+      "spread": "Pilihanmu tidak berkumpul di satu tempat",
+      "few": "Hampir tidak ada yang kamu pilih",
+      "none": "Tidak satu pun yang kamu pilih",
+      "many": "Hampir semuanya terasa cocok"
+    },
+    "body": {
+      "same": "Itu memang golonganmu. Tapi tanpa label pun, salah satu dari empat cerita biasanya ada di depan, dan kadang kebetulan itu golonganmu.",
+      "other": "Tapi itu bukan golonganmu. Tanpa label, deskripsi golongan lain terdengar lebih mirip kamu.",
+      "open": "Kami tidak membandingkannya dengan golongan darahmu. Artinya hanya ini: tanpa melihat label, kamu paling banyak memilih kalimat dari cerita ini.",
+      "tie": "Kamu memilih sama banyak dari keduanya, jadi tidak ada satu pemenang. Kalaupun salah satunya golonganmu, yang lain sama cocoknya.",
+      "spread": "Tiga cerita atau lebih sama-sama di depan. Kalau hanya satu deskripsi yang cocok denganmu, pilihanmu tidak akan tersebar begini.",
+      "few": "Kamu hanya memilih satu atau dua dari dua belas kalimat. Itu terlalu sedikit untuk disebut dekat dengan golongan mana pun. Deskripsi ini kurang mengena untukmu.",
+      "none": "Dari dua belas kalimat, tidak ada yang terasa seperti kamu. Cerita keempat golongan darah lewat begitu saja.",
+      "many": "Kamu memilih sepuluh kalimat atau lebih dari dua belas. Kalau hampir semua cerita cocok untuk satu orang, kalimat ini tidak bisa membagi orang menjadi empat kelompok."
+    },
+    "margin": {
+      "clear": "Jumlahnya setidaknya dua kalimat lebih banyak daripada urutan kedua.",
+      "narrow": "Selisihnya dengan urutan kedua hanya satu kalimat. Satu pilihan berbeda, hasilnya seri."
+    },
+    "pair": {
+      "A_B": "Kamu memilih kalimat tentang memeriksa lebih dulu dan kalimat tentang mengikuti hal yang menarik. Ini lebih dekat ke menyiapkan semuanya, lalu membiarkan hati memilih arah.",
+      "A_O": "Kamu memilih kalimat tentang memeriksa lebih dulu dan kalimat tentang maju lebih dulu. Ini lebih dekat ke melihat sekeliling sekali, baru maju.",
+      "A_AB": "Kamu memilih kalimat tentang memeriksa lebih dulu dan kalimat tentang menimbang keadaan. Ini lebih dekat ke merapikan semuanya di kepala sebelum bergerak.",
+      "B_O": "Kamu memilih kalimat tentang mengikuti hal yang menarik dan kalimat tentang maju lebih dulu. Ini lebih dekat ke bergerak dulu, menimbang belakangan.",
+      "B_AB": "Kamu memilih kalimat tentang mengikuti hal yang menarik dan kalimat tentang menimbang keadaan. Ini lebih dekat ke melakukan yang kamu mau, asalkan alasannya masuk akal bagimu.",
+      "O_AB": "Kamu memilih kalimat tentang maju lebih dulu dan kalimat tentang menimbang keadaan. Ini lebih dekat ke berdiri di depan sambil mengubah cara saat keadaan berubah."
+    },
+    "solo": {
+      "A": "Semua pilihanmu tentang memeriksa lebih dulu. Kalimat tentang mengikuti hal yang menarik atau maju lebih dulu tidak kamu pilih.",
+      "B": "Semua pilihanmu tentang mengikuti hal yang menarik. Kalimat tentang memeriksa lebih dulu atau menimbang keadaan tidak kamu pilih.",
+      "O": "Semua pilihanmu tentang maju lebih dulu. Kalimat tentang berhati-hati atau menimbang keadaan tidak kamu pilih.",
+      "AB": "Semua pilihanmu tentang menimbang keadaan. Kalimat tentang maju lebih dulu atau mengikuti hal yang menarik tidak kamu pilih."
+    },
+    "clash": {
+      "A1_B1": "Kamu butuh rencana supaya tenang, tapi hal yang menarik kamu dahulukan. Mungkin rencana untuk kewajiban, dan spontan untuk hal yang kamu suka.",
+      "A3_O1": "Kamu memikirkan bagaimana ucapanmu terdengar, tapi tetap mengajak bicara lebih dulu. Mungkin bukan tidak cemas, melainkan tetap maju meski cemas.",
+      "A2_B2": "Kamu menjaga supaya tidak merepotkan, tapi tetap memakai caramu. Mungkin kamu memisahkan urusan yang menyentuh orang lain dari hal yang bisa kamu putuskan sendiri.",
+      "AB1_O3": "Kamu mencari alasan, tapi yakin hal baru akan berhasil. Mungkin kamu mulai dengan optimis, lalu mencari alasan saat ada masalah.",
+      "A1_AB3": "Kamu butuh rencana supaya tenang, tapi cepat menyesuaikan diri saat berubah. Mungkin yang menenangkan adalah punya rencana, bukan menjalankannya persis.",
+      "none": "Tidak ada pasangan pilihanmu yang jelas bertentangan. Semuanya terbaca seperti ucapan satu orang."
+    },
+    "own": {
+      "0": "Dari cerita golonganmu sendiri, tidak satu pun kamu pilih. Apakah akan berbeda kalau labelnya terlihat?",
+      "1": "Dari cerita golonganmu sendiri, hanya satu yang kamu pilih. Lebih banyak yang meleset daripada yang kena.",
+      "2": "Dari cerita golonganmu sendiri, dua yang kamu pilih. Satu meleset.",
+      "3": "Ketiga kalimat dari cerita golonganmu kamu pilih semua, dan itu tanpa melihat label.",
+      "unknown": "Tidak tahu golongan darah juga tidak apa-apa. Yang terbaca dari pilihanmu tetap sama.",
+      "declined": "Kamu tidak menyebut golongan darah, jadi perbandingannya kami lewati. Kamu bisa mencocokkan sendiri dengan jumlah di atas."
+    },
+    "reach": {
+      "1": "Kamu hanya memilih dari satu cerita. Meski begitu, orang dengan golongan apa pun bisa dengan mudah memilih kalimat di bawah. Tidak tertulis kapan, jadi pembaca mengisi sendiri kejadian yang pas.",
+      "2": "Golongan darahmu satu, tapi kamu memilih dari dua cerita. Tidak tertulis kapan dan dengan siapa, jadi kamu sendiri yang mengisi kejadian yang pas.",
+      "3": "Golongan darahmu satu, tapi kamu memilih dari tiga cerita. Kalimat yang tidak menyebut kapan mudah masuk ke ingatan banyak orang.",
+      "4": "Golongan darahmu satu, tapi kamu memilih dari keempat cerita. Kalimat seluas ini terdengar pribadi bagi hampir siapa pun yang membacanya."
+    },
+    "try": {
+      "same": "Bacakan hanya kalimat pilihanmu kepada teman yang tidak tahu golongan darahmu, lalu minta dia menebak. Kalau tebakannya lain, tanyakan alasannya.",
+      "other": "Lain kali ada yang bertanya golongan darahmu, minta dia menebak dulu. Dengarkan apakah alasannya sama dengan kalimat yang kamu pilih hari ini.",
+      "open": "Bacakan satu kalimat pilihanmu kepada teman dan tanyakan apakah dia juga begitu. Bicarakan golongan darah setelah dia menjawab.",
+      "mixed": "Ambil satu kalimat dari tiap cerita yang seri, lalu cari kejadian nyata minggu lalu. Kalimat yang punya kejadian itulah tentang kamu.",
+      "few": "Daripada memakai deskripsi jadi, tulis satu kalimat tentang dirimu. Pastikan ada kapan dan bersama siapa.",
+      "many": "Tambahkan “saat rapat” atau “di depan keluarga” pada satu kalimat pilihanmu, lalu baca lagi. Simpan hanya yang masih benar."
+    },
+    "h": {
+      "count": "Asal kalimat pilihanmu",
+      "own": "Dibandingkan dengan cerita golonganmu",
+      "hit": "Dipilih",
+      "miss": "Tidak dipilih",
+      "clash": "Yang terbaca dari gabungan pilihanmu",
+      "why": "Mengapa beberapa cerita cocok sekaligus?",
+      "sources": "Lihat asal setiap pilihan",
+      "try": "Coba ini"
+    },
+    "toCards": "Lihat kartu tiap golongan darah"
+  }
 }

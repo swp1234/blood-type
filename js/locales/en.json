@@ -1,12 +1,158 @@
 {
   "meta":{"title":"Blood Type Culture Cards | Folklore vs Evidence","description":"Explore A, B, O and AB personality stereotypes while keeping the scientific evidence visible."},
   "app":{"eyebrow":"Cultural folklore · not a diagnosis","title":"Blood Type Culture Cards","subtitle":"See the familiar stereotype, then keep the evidence beside it."},
-  "selection":{"evidence_title":"What the research says","evidence_body":"A survey of more than 10,000 people found that blood type explained less than 0.3% of personality differences. These cards are conversation prompts, not measurements of you.","source":"Read the large survey","title":"Choose a blood type","desc":"No quiz, account or personal details. Your choice stays in this browser."},
+  "selection":{"evidence_title":"What the research says","evidence_body":"A survey of more than 10,000 people found that blood type explained less than 0.3% of personality differences. These cards are conversation prompts, not measurements of you.","source":"Read the large survey","title":"Choose a blood type","desc":"Tap a card and it opens right away. No account or personal details, and your choice stays in this browser."},
   "profiles":{"A":{"short":"Organized · considerate","title":"Type A in popular folklore","summary":"Traditionally described as organized, considerate and cautious. This is a cultural stereotype, not a trait result."},"B":{"short":"Creative · independent","title":"Type B in popular folklore","summary":"Traditionally described as creative, independent and spontaneous. This is a cultural stereotype, not a trait result."},"O":{"short":"Confident · social","title":"Type O in popular folklore","summary":"Traditionally described as confident, social and decisive. This is a cultural stereotype, not a trait result."},"AB":{"short":"Analytical · adaptable","title":"Type AB in popular folklore","summary":"Traditionally described as analytical, adaptable and hard to categorize. This is a cultural stereotype, not a trait result."}},
   "result":{"label":"Traditional stereotype","reflect_title":"Use it as a prompt","reflect_body":"Which words feel familiar, which do not, and what real experiences explain the difference? A label is less useful than your examples.","evidence_title":"Evidence check","evidence_body":"Studies do not support using ABO type to predict a person's character, relationships, career or health.","source_large":"Large survey","source_small":"Smaller study and limits"},
   "common":{"back":"Choose another"},
   "share":{"button":"Share this culture card","title":"Blood Type Culture Cards","text":"Compare blood-type personality folklore with what research actually found.","success":"Shared without including your selected type.","copied":"Link copied without including your selected type.","error":"Sharing was not available. Please copy the page address."},
   "related":{"title":"Continue with a real task","reaction":"Reaction Time","reaction_desc":"Measure five rounds","iq":"10-Puzzle Challenge","iq_desc":"Solve without a timer","guide":"Evidence guide","guide_desc":"Culture, studies and limits"},
   "footer":{"privacy":"Privacy","home":"DopaBrain home"},
-  "accessibility":{"skip":"Skip to the main content"}
+  "accessibility":{"skip":"Skip to the main content"},
+  "play": {
+    "title": "Blood type descriptions with the labels off",
+    "desc": "These are common blood type personality claims with the type names removed. Pick the ones that sound like you, then see which type each one was written for.",
+    "meta": "12 lines · about a minute",
+    "start": "Pick with the labels off",
+    "prompt": "Does this sound like you?",
+    "yes": "Sounds like me",
+    "no": "Not me",
+    "prev": "Previous line",
+    "ownTitle": "Last one: what's your blood type?",
+    "ownDesc": "Used only to compare with your picks. It isn't saved or sent.",
+    "ownUnknown": "I don't know",
+    "ownDeclined": "I'd rather not say",
+    "mine": "Your type",
+    "label": "Your picks, labels off",
+    "again": "Pick again",
+    "share": "Share this activity",
+    "shareText": "12 blood type personality claims with the labels off. Which ones sound like you?",
+    "limit": "A close match doesn't mean blood type theory is right. In a survey of more than 10,000 people, blood type explained less than 0.3% of personality differences.",
+    "story": {
+      "A": "Type A story",
+      "B": "Type B story",
+      "O": "Type O story",
+      "AB": "Type AB story"
+    },
+    "type": {
+      "A": "Type A",
+      "B": "Type B",
+      "O": "Type O",
+      "AB": "Type AB"
+    },
+    "count": {
+      "0": "0 of 3",
+      "1": "1 of 3",
+      "2": "2 of 3",
+      "3": "3 of 3"
+    },
+    "s": {
+      "O1": "I'm often the one who starts talking to someone new.",
+      "A1": "I can't relax until there's a plan.",
+      "AB1": "Even when I'm upset, I look for the reason first.",
+      "B1": "When something grabs me, I do that first.",
+      "A3": "Before I speak, I think again about how it will sound.",
+      "O2": "When a group can't decide, I decide.",
+      "B3": "My mind wanders and comes back with odd ideas.",
+      "AB2": "I seem like a different person depending on who I'm with.",
+      "A2": "I'm careful not to be a bother to people.",
+      "O3": "Even if I've never done it, I assume it will work out.",
+      "AB3": "When plans change, I adjust quickly.",
+      "B2": "Even if others disagree, I do it my way."
+    },
+    "why": {
+      "O1": "Almost everyone has talked to a stranger a few times. The days you stayed quiet are harder to recall.",
+      "A1": "Before an exam or a trip, plenty of people reach for a plan. Think of a week like that and the line fits.",
+      "AB1": "Looking back once you've cooled down, the part where you reasoned it out is what comes to mind.",
+      "B1": "Picture a day when something you love was right in front of you. Most people would nod at this one.",
+      "A3": "In front of a strict boss, or when asking a favor, anyone picks their words.",
+      "O2": "Count small things like where to have lunch, and few people have never made the call.",
+      "B3": "You can't see inside other people's heads, so odd ideas feel like something only you have.",
+      "AB2": "Few people act the same at work and at home, so many readers hear themselves in this.",
+      "A2": "Hardly anyone says they're fine with being a bother. It's a kind thing to say about yourself, so it's easy to pick.",
+      "O3": "When you remember something that went well, it feels as if you knew it all along.",
+      "AB3": "When plans change you end up adjusting, like it or not. The adjusting is what you remember.",
+      "B2": "One decision you made alone is enough to make this fit. The times you went along don't get counted."
+    },
+    "head": {
+      "A": "Your picks overlap most with the Type A story",
+      "B": "Your picks overlap most with the Type B story",
+      "O": "Your picks overlap most with the Type O story",
+      "AB": "Your picks overlap most with the Type AB story",
+      "tie": "Two stories came out even",
+      "spread": "Your picks didn't gather in one place",
+      "few": "You picked almost nothing",
+      "none": "You didn't pick a single line",
+      "many": "You said almost all of them fit"
+    },
+    "body": {
+      "same": "That's your own type. But even with the labels off, one story usually comes out ahead, and sometimes it just happens to be yours.",
+      "other": "It isn't your own type, though. With the labels off, another type's description sounded more like you.",
+      "open": "We didn't compare it with your blood type. It only means you picked the most lines from this story when no label was showing.",
+      "tie": "You picked the same number from both, so there's no single winner. Even if one of them is your type, the other fit just as well.",
+      "spread": "Three or more stories tied for the lead. If only one type's description suited you, your picks wouldn't scatter like this.",
+      "few": "You picked only one or two of the twelve lines. That's too little to call any story close. These descriptions mostly missed you.",
+      "none": "None of the twelve lines sounded like you. All four blood type stories passed you by.",
+      "many": "You picked ten or more of the twelve lines. If nearly all four stories fit one person, these lines can't really sort people into four groups."
+    },
+    "margin": {
+      "clear": "You picked at least two more lines here than from the runner-up.",
+      "narrow": "It's ahead of the runner-up by one line. Change one pick and they'd be level."
+    },
+    "pair": {
+      "A_B": "You picked lines about checking ahead and lines about following what pulls you. That leans toward doing the prep, then letting your mood choose the direction.",
+      "A_O": "You picked lines about checking ahead and lines about stepping up. That leans toward taking the lead after one look around.",
+      "A_AB": "You picked lines about checking ahead and lines about reading the situation. That leans toward sorting things out in your head before you move.",
+      "B_O": "You picked lines about following what pulls you and lines about stepping up. That leans toward moving first and weighing it later.",
+      "B_AB": "You picked lines about following what pulls you and lines about reading the situation. That leans toward doing what you want, as long as the reason makes sense to you.",
+      "O_AB": "You picked lines about stepping up and lines about reading the situation. That leans toward leading, then changing your approach when the situation does."
+    },
+    "solo": {
+      "A": "Every line you picked is about checking ahead. You left out the ones about following a pull or stepping up first.",
+      "B": "Every line you picked is about following what pulls you. You left out the ones about checking ahead or reading the situation.",
+      "O": "Every line you picked is about stepping up. You left out the ones about being careful or reading the situation.",
+      "AB": "Every line you picked is about reading the situation. You left out the ones about stepping up or following a pull."
+    },
+    "clash": {
+      "A1_B1": "You need a plan to relax, yet you do what grabs you first. Maybe plans are for chores and impulse is for things you love.",
+      "A3_O1": "You worry about how you'll sound, yet you start the conversation. Maybe it isn't that you don't worry, but that you walk over anyway.",
+      "A2_B2": "You take care not to be a bother, yet you keep to your own way. Maybe you separate what touches other people from what is yours to decide.",
+      "AB1_O3": "You look for reasons, yet you assume new things will work out. Maybe you start with optimism and turn to reasons when something goes wrong.",
+      "A1_AB3": "You need a plan to relax, yet you adjust quickly when it changes. Maybe the comfort is in having a plan, not in keeping to it.",
+      "none": "None of your picks clash in an obvious way. They read like one person talking."
+    },
+    "own": {
+      "0": "You picked nothing from your own type's story. Would that have changed with the label on?",
+      "1": "You picked just one line from your own type's story. More of it missed than fit.",
+      "2": "You picked two lines from your own type's story. One missed.",
+      "3": "You picked all three lines from your own type's story, and you did it without seeing the label.",
+      "unknown": "Not knowing your type is fine. What your picks say stays the same.",
+      "declined": "You kept your type to yourself, so we skipped the comparison. You can check the counts above in your head."
+    },
+    "reach": {
+      "1": "You picked from only one type's story. Still, people of any type could easily choose the lines below. They never say when, so the reader fills in a scene that fits.",
+      "2": "You have one blood type, yet you picked from two stories. The lines don't say when or with whom, so you supply a scene that fits.",
+      "3": "You have one blood type, yet you picked from three stories. A line that leaves out the when slots easily into many people's memories.",
+      "4": "You have one blood type, yet you picked from all four stories. Lines this broad tend to sound personal to whoever reads them."
+    },
+    "try": {
+      "same": "Read only your picks to a friend who doesn't know your type and ask which type they'd guess. If they guess another one, ask why.",
+      "other": "Next time someone asks your blood type, ask them to guess first. Listen for whether their reasons match the lines you picked today.",
+      "open": "Read one of your picks to a friend and ask if it's true for them too. Bring up blood types only after they answer.",
+      "mixed": "Take one line from each of the tied stories and look for a real moment last week when it was true. The one with a moment is about you.",
+      "few": "Skip the ready-made descriptions and write one sentence about yourself. Make sure it says when, and with whom.",
+      "many": "Add \"in meetings\" or \"with my family\" to one of your picks and read it again. Keep only the lines that still hold."
+    },
+    "h": {
+      "count": "Where your picks came from",
+      "own": "Compared with your own type's story",
+      "hit": "You picked",
+      "miss": "You didn't pick",
+      "clash": "What your picks say together",
+      "why": "Why do several stories fit at once?",
+      "sources": "See the source of every pick",
+      "try": "Try this"
+    },
+    "toCards": "See the blood type cards"
+  }
 }

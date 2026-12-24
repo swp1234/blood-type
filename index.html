@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="theme-color" content="#2B1420">
   <meta name="description" content="Choose A, B, O or AB to explore a blood-type personality stereotype, then compare it with what large studies actually found.">
-  <meta name="dateModified" content="2026-11-30">
+  <meta name="dateModified" content="2026-12-25">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Blood Type Culture Cards | Folklore vs Evidence">
   <meta property="og:description" content="Explore familiar A, B, O and AB personality stereotypes with the scientific boundary kept visible.">
@@ -22,7 +22,7 @@
   <link rel="alternate" type="application/rss+xml" title="DopaBrain Guides RSS" href="https://dopabrain.com/portal/blog/feed.xml">
   <link rel="manifest" href="manifest.json">
   <link rel="icon" href="icon-192.svg">
-  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/style.css?v=20261225">
   <title data-i18n="meta.title">Blood Type Culture Cards | Folklore vs Evidence</title>
   <script type="application/ld+json">
   {"@context":"https://schema.org","@type":"WebApplication","name":"Blood Type Culture Cards","description":"An entertainment tool for comparing blood-type personality folklore with research evidence.","url":"https://dopabrain.com/blood-type/","applicationCategory":"EntertainmentApplication","isAccessibleForFree":true,"publisher":{"@type":"Organization","name":"DopaBrain","url":"https://dopabrain.com/","sameAs":["https://github.com/swp1234","https://dev.to/woodori1234max","https://disquiet.io/products/dopabrain"]}}
@@ -57,10 +57,16 @@
   </header>
 
   <main id="main" class="shell">
-    <section class="hero dx-intro" aria-labelledby="page-title">
+    <section id="intro-screen" class="hero dx-intro" aria-labelledby="page-title">
       <div class="dx-stage" aria-hidden="true"><img class="dx-char" src="/portal/img/domains/fortune/blood-type.svg" alt="" width="240" height="180"></div><p class="eyebrow" data-i18n="app.eyebrow">Cultural folklore · not a diagnosis</p>
       <h1 id="page-title" data-i18n="app.title">Blood Type Culture Cards</h1>
       <p class="lead" data-i18n="app.subtitle">See the familiar stereotype, then keep the evidence beside it.</p>
+      <div class="play-intro">
+        <h2 data-i18n="play.title">Blood type descriptions with the labels off</h2>
+        <p data-i18n="play.desc">These are common blood type personality claims with the type names removed. Pick the ones that sound like you, then see which type each one was written for.</p>
+        <button id="start-btn" class="primary-button" type="button" data-i18n="play.start">Pick with the labels off</button>
+        <p class="play-meta" data-i18n="play.meta">12 lines · about a minute</p>
+      </div>
       <div class="boundary" role="note">
         <strong data-i18n="selection.evidence_title">What the research says</strong>
         <p data-i18n="selection.evidence_body">A survey of more than 10,000 people found that blood type explained less than 0.3% of personality differences. These cards are conversation prompts, not measurements of you.</p>
@@ -68,9 +74,39 @@
       </div>
     </section>
 
+    <section id="play-screen" class="panel" hidden aria-labelledby="play-line">
+      <div class="play-top">
+        <span id="play-progress-text"></span>
+        <div class="play-track" aria-hidden="true"><i id="play-progress-bar"></i></div>
+      </div>
+      <p id="play-prompt" class="play-prompt"></p>
+      <h2 id="play-line" class="play-line" tabindex="-1"></h2>
+      <div id="play-options" class="play-options" role="group" aria-labelledby="play-line"></div>
+      <button id="play-prev" class="text-button" type="button">← <span data-i18n="play.prev">Previous line</span></button>
+    </section>
+
+    <section id="screen-result" class="panel" hidden aria-labelledby="play-head">
+      <p class="eyebrow" data-i18n="play.label">Your picks, labels off</p>
+      <div data-answer-reading>
+        <h2 id="play-head" tabindex="-1"></h2>
+        <div id="play-core"></div>
+      </div>
+      <div class="evidence-card" role="note">
+        <p data-i18n="play.limit">A close match doesn't mean blood type theory is right. In a survey of more than 10,000 people, blood type explained less than 0.3% of personality differences.</p>
+        <a href="https://www.jstage.jst.go.jp/article/jjpsy/advpub/0/advpub_85.13016/_article" target="_blank" rel="noopener noreferrer" data-i18n="result.source_large">Large survey</a>
+      </div>
+      <div id="play-reading" data-answer-reading></div>
+      <div class="play-actions">
+        <button id="play-share" class="primary-button" type="button" data-i18n="play.share">Share this activity</button>
+        <button id="play-again" class="quiet-button" type="button" data-i18n="play.again">Pick again</button>
+        <button id="play-to-cards" class="quiet-button" type="button" data-i18n="play.toCards">See the blood type cards</button>
+      </div>
+      <p id="play-share-status" class="status" role="status"></p>
+    </section>
+
     <section id="selection-screen" class="panel" aria-labelledby="choice-title">
       <h2 id="choice-title" data-i18n="selection.title">Choose a blood type</h2>
-      <p data-i18n="selection.desc">No quiz, account or personal details. Your choice stays in this browser.</p>
+      <p data-i18n="selection.desc">Tap a card and it opens right away. No account or personal details, and your choice stays in this browser.</p>
       <div class="type-grid">
         <button class="type-button" type="button" data-blood-type="A"><span>A</span><small data-i18n="profiles.A.short">Organized · considerate</small></button>
         <button class="type-button" type="button" data-blood-type="B"><span>B</span><small data-i18n="profiles.B.short">Creative · independent</small></button>
@@ -101,7 +137,7 @@
       <p id="share-status" class="status" role="status"></p>
     </section>
 
-    <section class="related" aria-labelledby="related-title">
+    <section id="related-section" class="related" aria-labelledby="related-title">
       <h2 id="related-title" data-i18n="related.title">Continue with a real task</h2>
       <div id="related-links" class="related-grid">
         <a href="/reaction-test/" data-target-slug="reaction_test"><strong data-i18n="related.reaction">Reaction Time</strong><span data-i18n="related.reaction_desc">Measure five rounds</span></a>
@@ -112,8 +148,9 @@
   </main>
 
   <footer><a href="/portal/privacy-policy.html" data-i18n="footer.privacy">Privacy</a><span>·</span><a href="/portal/" data-i18n="footer.home">DopaBrain home</a></footer>
-  <script src="js/i18n.js"></script>
-  <script src="js/app.js"></script>
+  <script src="js/i18n.js?v=20261225"></script>
+  <script src="js/play.js?v=20261225"></script>
+  <script src="js/app.js?v=20261225"></script>
   <script>if('serviceWorker' in navigator){navigator.serviceWorker.register('sw.js').catch(()=>{})}</script>
     <script src="/portal/js/viral-challenge-bar.js" defer></script>
 </body>

@@ -15,6 +15,10 @@
       this.resultTitle = document.getElementById("result-title");
       this.resultSummary = document.getElementById("result-summary");
       this.shareStatus = document.getElementById("share-status");
+      this.play = new window.BloodTypePlay.LabelFreePlay({
+        track: (name) => this.track(name, { content_language: this.getLanguage() }),
+        share: (text, status) => this.share(text, status),
+      });
       this.attachEvents();
       this.track("blood_type_culture_view", {
         content_language: this.getLanguage(),
@@ -44,7 +48,9 @@
         button.addEventListener("click", () => this.openCard(button.dataset.bloodType));
       });
       document.getElementById("back-button").addEventListener("click", () => this.showChoices());
-      document.getElementById("share-button").addEventListener("click", () => this.share());
+      document.getElementById("share-button").addEventListener("click", () => {
+        if (this.currentType) this.share(window.i18n.t("share.text"), this.shareStatus);
+      });
       document.querySelectorAll("#related-links [data-target-slug]").forEach((link, index) => {
         link.addEventListener("click", () => {
           const target = link.dataset.targetSlug;
@@ -72,6 +78,7 @@
           menu.setAttribute("hidden", "");
           toggle.setAttribute("aria-expanded", "false");
           if (this.currentType) this.renderCard();
+          this.play.refresh();
         });
       });
       document.addEventListener("click", (event) => {
@@ -122,25 +129,24 @@
       return url.toString();
     }
 
-    async share() {
-      if (!this.currentType) return;
+    async share(text, status) {
       const shareData = {
         title: window.i18n.t("share.title"),
-        text: window.i18n.t("share.text"),
+        text,
         url: this.getShareUrl(),
       };
       try {
         if (navigator.share) {
           await navigator.share(shareData);
           this.track("blood_type_culture_share", { method: "native" });
-          this.shareStatus.textContent = window.i18n.t("share.success");
+          status.textContent = window.i18n.t("share.success");
           return;
         }
         await navigator.clipboard.writeText(`${shareData.text} ${shareData.url}`);
         this.track("blood_type_culture_share", { method: "clipboard" });
-        this.shareStatus.textContent = window.i18n.t("share.copied");
+        status.textContent = window.i18n.t("share.copied");
       } catch (error) {
-        if (error?.name !== "AbortError") this.shareStatus.textContent = window.i18n.t("share.error");
+        if (error?.name !== "AbortError") status.textContent = window.i18n.t("share.error");
       }
     }
   }

@@ -1,11 +1,157 @@
 {
   "meta":{"title":"Blutgruppen-Kulturkarten | Folklore und Evidenz","description":"Entdecke die Stereotype zu A, B, 0 und AB und behalte dabei die Forschung im Blick."},
   "app":{"eyebrow":"Kulturelle Folklore · keine Diagnose","title":"Blutgruppen-Kulturkarten","subtitle":"Sieh dir das bekannte Klischee an und vergleiche es direkt mit der Evidenz."},
-  "selection":{"evidence_title":"Was die Forschung sagt","evidence_body":"Eine Befragung mit mehr als 10.000 Menschen ergab, dass die Blutgruppe weniger als 0,3 % der Persönlichkeitsunterschiede erklärte. Die Karten sind Gesprächsimpulse, keine Messung deiner Person.","source":"Große Befragung lesen","title":"Blutgruppe wählen","desc":"Kein Quiz, kein Konto, keine persönlichen Angaben. Deine Auswahl bleibt in diesem Browser."},
+  "selection":{"evidence_title":"Was die Forschung sagt","evidence_body":"Eine Befragung mit mehr als 10.000 Menschen ergab, dass die Blutgruppe weniger als 0,3 % der Persönlichkeitsunterschiede erklärte. Die Karten sind Gesprächsimpulse, keine Messung deiner Person.","source":"Große Befragung lesen","title":"Blutgruppe wählen","desc":"Tippe auf eine Karte, sie öffnet sich sofort. Kein Konto, keine persönlichen Angaben, und deine Auswahl bleibt in diesem Browser."},
   "profiles":{"A":{"short":"Organisiert · rücksichtsvoll","title":"Typ A in der populären Folklore","summary":"Traditionell als organisiert, rücksichtsvoll und vorsichtig beschrieben. Das ist ein kulturelles Klischee, kein Persönlichkeitsergebnis."},"B":{"short":"Kreativ · unabhängig","title":"Typ B in der populären Folklore","summary":"Traditionell als kreativ, unabhängig und spontan beschrieben. Das ist ein kulturelles Klischee, kein Persönlichkeitsergebnis."},"O":{"short":"Selbstbewusst · gesellig","title":"Typ 0 in der populären Folklore","summary":"Traditionell als selbstbewusst, gesellig und entschlossen beschrieben. Das ist ein kulturelles Klischee, kein Persönlichkeitsergebnis."},"AB":{"short":"Analytisch · anpassungsfähig","title":"Typ AB in der populären Folklore","summary":"Traditionell als analytisch, anpassungsfähig und schwer einzuordnen beschrieben. Das ist ein kulturelles Klischee, kein Persönlichkeitsergebnis."}},
   "result":{"label":"Traditionelles Klischee","reflect_title":"Als Gesprächsfrage nutzen","reflect_body":"Welche Wörter passen, welche nicht, und welche echten Erfahrungen erklären den Unterschied? Konkrete Beispiele sind nützlicher als ein Etikett.","evidence_title":"Evidenzcheck","evidence_body":"Studien stützen nicht, mit dem ABO-Typ Charakter, Beziehungen, Beruf oder Gesundheit vorherzusagen.","source_large":"Große Befragung","source_small":"Kleinere Studie und Grenzen"},
   "common":{"back":"Andere Blutgruppe wählen"},
   "share":{"button":"Kulturkarte teilen","title":"Blutgruppen-Kulturkarten","text":"Vergleiche Blutgruppen-Folklore mit den tatsächlichen Forschungsergebnissen.","success":"Geteilt, ohne deine Auswahl zu nennen.","copied":"Link kopiert, ohne deine Auswahl zu nennen.","error":"Teilen war nicht möglich. Bitte kopiere die Seitenadresse."},
   "related":{"title":"Mit einer echten Aufgabe weitermachen","reaction":"Reaktionszeit","reaction_desc":"Fünf Runden messen","iq":"10-Rätsel-Challenge","iq_desc":"Ohne Zeitlimit lösen","guide":"Evidenz-Leitfaden","guide_desc":"Kultur, Studien und Grenzen"},
-  "footer":{"privacy":"Datenschutz","home":"DopaBrain-Startseite"},"accessibility":{"skip":"Zum Hauptinhalt springen"}
+  "footer":{"privacy":"Datenschutz","home":"DopaBrain-Startseite"},"accessibility":{"skip":"Zum Hauptinhalt springen"},
+  "play": {
+    "title": "Blutgruppen-Beschreibungen ohne Etikett",
+    "desc": "Das sind verbreitete Sätze über den Charakter der Blutgruppen, nur ohne den Namen der Blutgruppe. Wähle, was zu dir passt, und sieh dann, über welche Gruppe der Satz eigentlich ging.",
+    "meta": "12 Sätze · etwa eine Minute",
+    "start": "Ohne Etikett auswählen",
+    "prompt": "Passt dieser Satz zu dir?",
+    "yes": "Passt zu mir",
+    "no": "Passt nicht",
+    "prev": "Voriger Satz",
+    "ownTitle": "Zum Schluss: Welche Blutgruppe hast du?",
+    "ownDesc": "Nur zum Vergleich mit deiner Auswahl. Wird weder gespeichert noch gesendet.",
+    "ownUnknown": "Weiß ich nicht",
+    "ownDeclined": "Möchte ich nicht sagen",
+    "mine": "Deine Gruppe",
+    "label": "Deine Auswahl ohne Etikett",
+    "again": "Noch einmal wählen",
+    "share": "Dieses Spiel teilen",
+    "shareText": "12 Sätze über Blutgruppen und Charakter, ohne Etikett. Welche passen zu dir?",
+    "limit": "Viele Treffer heißen nicht, dass die Blutgruppenlehre stimmt. In einer Befragung mit mehr als 10.000 Menschen erklärte die Blutgruppe weniger als 0,3 % der Persönlichkeitsunterschiede.",
+    "story": {
+      "A": "Erzählung über Typ A",
+      "B": "Erzählung über Typ B",
+      "O": "Erzählung über Typ 0",
+      "AB": "Erzählung über Typ AB"
+    },
+    "type": {
+      "A": "Typ A",
+      "B": "Typ B",
+      "O": "Typ 0",
+      "AB": "Typ AB"
+    },
+    "count": {
+      "0": "0 von 3",
+      "1": "1 von 3",
+      "2": "2 von 3",
+      "3": "3 von 3"
+    },
+    "s": {
+      "O1": "Neue Leute spreche ich oft als Erstes an.",
+      "A1": "Erst wenn ein Plan steht, bin ich beruhigt.",
+      "AB1": "Auch wenn mich etwas kränkt, suche ich zuerst nach dem Grund.",
+      "B1": "Wenn mich etwas packt, mache ich das zuerst.",
+      "A3": "Bevor ich etwas sage, überlege ich noch einmal, wie es klingt.",
+      "O2": "Wenn sich eine Gruppe nicht einigen kann, entscheide ich.",
+      "B3": "Ich schweife ab und komme mit schrägen Ideen zurück.",
+      "AB2": "Je nachdem, mit wem ich zusammen bin, wirke ich wie ein anderer Mensch.",
+      "A2": "Ich achte darauf, niemandem zur Last zu fallen.",
+      "O3": "Auch bei etwas ganz Neuem gehe ich davon aus, dass es klappt.",
+      "AB3": "Wenn sich Pläne ändern, stelle ich mich schnell um.",
+      "B2": "Auch wenn andere es anders sehen, mache ich es auf meine Art."
+    },
+    "why": {
+      "O1": "Fast jeder hat schon ein paar Mal Fremde angesprochen. An die Tage, an denen man still blieb, erinnert man sich schlechter.",
+      "A1": "Vor einer Prüfung oder Reise greifen viele zu einem Plan. Denk an so eine Woche, und der Satz passt.",
+      "AB1": "Wenn der Ärger verraucht ist, fällt einem zuerst der Teil ein, in dem man vernünftig überlegt hat.",
+      "B1": "Denk an einen Tag, an dem etwas direkt vor dir lag, das du liebst. Da würden die meisten nicken.",
+      "A3": "Vor strengen Menschen oder bei einer Bitte legt sich jeder die Worte zurecht.",
+      "O2": "Zählt man Kleinigkeiten wie das Mittagessen mit, hat fast jeder schon einmal für alle entschieden.",
+      "B3": "In fremde Köpfe kann man nicht schauen. Deshalb wirken schräge Ideen, als hätte nur man selbst sie.",
+      "AB2": "Kaum jemand ist zu Hause genauso wie bei der Arbeit. Deshalb erkennen sich viele in diesem Satz.",
+      "A2": "Kaum jemand sagt, dass es ihm egal ist, anderen zur Last zu fallen. Der Satz klingt nett und ist darum leicht gewählt.",
+      "O3": "Wenn etwas gut ausgegangen ist, fühlt es sich hinterher an, als hätte man es immer gewusst.",
+      "AB3": "Ändern sich Pläne, stellt man sich am Ende um, ob man will oder nicht. Genau das bleibt im Gedächtnis.",
+      "B2": "Eine einzige eigene Entscheidung reicht, damit der Satz passt. Die Male, in denen man nachgegeben hat, zählt man nicht mit."
+    },
+    "head": {
+      "A": "Am meisten deckt sich deine Auswahl mit Typ A",
+      "B": "Am meisten deckt sich deine Auswahl mit Typ B",
+      "O": "Am meisten deckt sich deine Auswahl mit Typ 0",
+      "AB": "Am meisten deckt sich deine Auswahl mit Typ AB",
+      "tie": "Zwei Erzählungen liegen gleichauf",
+      "spread": "Deine Auswahl sammelt sich nirgends",
+      "few": "Du hast fast nichts ausgewählt",
+      "none": "Du hast keinen einzigen Satz ausgewählt",
+      "many": "Du findest dich in fast allen Sätzen wieder"
+    },
+    "body": {
+      "same": "Das ist deine eigene Blutgruppe. Aber auch ohne Etikett liegt meist eine der vier vorn, und manchmal ist es zufällig deine.",
+      "other": "Es ist aber nicht deine Blutgruppe. Ohne Etikett klang die Beschreibung einer anderen Gruppe mehr nach dir.",
+      "open": "Mit deiner Blutgruppe haben wir das nicht verglichen. Es heißt nur, dass du ohne sichtbares Etikett hier die meisten Sätze gewählt hast.",
+      "tie": "Aus beiden hast du gleich viele Sätze gewählt, also gibt es keinen klaren Ersten. Selbst wenn eine davon deine Blutgruppe ist, hat die andere genauso gut gepasst.",
+      "spread": "Drei oder mehr Erzählungen teilen sich den ersten Platz. Würde nur eine Beschreibung zu dir passen, hätte sich deine Auswahl nicht so verteilt.",
+      "few": "Du hast nur einen oder zwei der zwölf Sätze gewählt. Das ist zu wenig, um von Nähe zu einer Gruppe zu sprechen. Die Beschreibungen haben dich kaum getroffen.",
+      "none": "Keiner der zwölf Sätze klang nach dir. Alle vier Erzählungen gingen an dir vorbei.",
+      "many": "Du hast zehn oder mehr der zwölf Sätze gewählt. Wenn fast alles über alle vier Gruppen auf einen Menschen passt, lassen sich Menschen damit nicht in vier Gruppen teilen."
+    },
+    "margin": {
+      "clear": "Das sind mindestens zwei Sätze mehr als beim zweiten Platz.",
+      "narrow": "Der Abstand zum zweiten Platz ist ein Satz. Eine andere Wahl, und es wäre ein Gleichstand."
+    },
+    "pair": {
+      "A_B": "Du hast Sätze übers Vorausschauen gewählt und Sätze darüber, dem nachzugehen, was dich reizt. Das geht eher in die Richtung: gut vorbereitet sein und die Lust entscheiden lassen, wohin.",
+      "A_O": "Du hast Sätze übers Vorausschauen gewählt und Sätze übers Vorangehen. Das geht eher in die Richtung: einmal umsehen, dann nach vorn.",
+      "A_AB": "Du hast Sätze übers Vorausschauen gewählt und Sätze übers Abwägen der Lage. Das geht eher in die Richtung: erst im Kopf sortieren, dann loslegen.",
+      "B_O": "Du hast Sätze darüber gewählt, dem nachzugehen, was dich reizt, und Sätze übers Vorangehen. Das geht eher in die Richtung: erst machen, später abwägen.",
+      "B_AB": "Du hast Sätze darüber gewählt, dem nachzugehen, was dich reizt, und Sätze übers Abwägen der Lage. Das geht eher in die Richtung: tun, was du willst, solange dich der Grund überzeugt.",
+      "O_AB": "Du hast Sätze übers Vorangehen gewählt und Sätze übers Abwägen der Lage. Das geht eher in die Richtung: vorn stehen und den Weg ändern, wenn sich die Lage ändert."
+    },
+    "solo": {
+      "A": "Alles, was du gewählt hast, handelt vom Vorausschauen. Sätze übers Vorangehen oder darüber, einem Reiz zu folgen, hast du ausgelassen.",
+      "B": "Alles, was du gewählt hast, handelt davon, einem Reiz zu folgen. Sätze übers Vorausschauen oder übers Abwägen der Lage hast du ausgelassen.",
+      "O": "Alles, was du gewählt hast, handelt vom Vorangehen. Vorsichtige Sätze und solche übers Abwägen der Lage hast du ausgelassen.",
+      "AB": "Alles, was du gewählt hast, handelt vom Abwägen der Lage. Sätze übers Vorangehen oder darüber, einem Reiz zu folgen, hast du ausgelassen."
+    },
+    "clash": {
+      "A1_B1": "Du brauchst einen Plan, um ruhig zu sein, und machst trotzdem zuerst, was dich packt. Vielleicht gilt der Plan den Pflichten und die Spontaneität dem, was du magst.",
+      "A3_O1": "Du überlegst, wie du klingst, und sprichst Leute trotzdem an. Vielleicht fehlt dir die Sorge nicht, du gehst nur mit ihr los.",
+      "A2_B2": "Du willst niemandem zur Last fallen und bleibst doch bei deiner Art. Vielleicht trennst du, was andere betrifft, von dem, was du allein entscheidest.",
+      "AB1_O3": "Du suchst nach Gründen und glaubst trotzdem, dass Neues klappt. Vielleicht startest du zuversichtlich und fängst an zu prüfen, wenn etwas hakt.",
+      "A1_AB3": "Du brauchst einen Plan, um ruhig zu sein, und stellst dich trotzdem schnell um. Vielleicht beruhigt dich, dass es einen Plan gibt, und nicht, dass er aufgeht.",
+      "none": "In deiner Auswahl widerspricht sich kein Satzpaar deutlich. Sie liest sich, als würde ein Mensch einfach weitererzählen."
+    },
+    "own": {
+      "0": "Aus der Erzählung über deine Blutgruppe hast du nichts gewählt. Wäre das mit Etikett anders gewesen?",
+      "1": "Aus der Erzählung über deine Blutgruppe hast du nur einen Satz gewählt. Es ging mehr daneben, als passte.",
+      "2": "Aus der Erzählung über deine Blutgruppe hast du zwei Sätze gewählt. Einer ging daneben.",
+      "3": "Du hast alle drei Sätze über deine Blutgruppe gewählt, und zwar ohne das Etikett zu sehen.",
+      "unknown": "Es macht nichts, wenn du deine Blutgruppe nicht kennst. Was deine Auswahl zeigt, bleibt gleich.",
+      "declined": "Du hast deine Blutgruppe für dich behalten, deshalb entfällt der Vergleich. Du kannst die Zahlen oben im Kopf abgleichen."
+    },
+    "reach": {
+      "1": "Du hast nur aus einer Erzählung gewählt. Trotzdem könnten Menschen mit jeder Blutgruppe die Sätze unten leicht wählen. Es steht nicht dabei, wann sie gelten, also ergänzt man beim Lesen eine passende Szene.",
+      "2": "Du hast eine Blutgruppe, aber aus zwei Erzählungen gewählt. In den Sätzen steht nicht, wann oder bei wem, also ergänzt du die passende Szene selbst.",
+      "3": "Du hast eine Blutgruppe, aber aus drei Erzählungen gewählt. Ein Satz ohne Zeitangabe passt mühelos in die Erinnerungen vieler Menschen.",
+      "4": "Du hast eine Blutgruppe, aber aus allen vier Erzählungen gewählt. So weit gefasste Sätze klingen für fast jeden persönlich."
+    },
+    "try": {
+      "same": "Lies jemandem, der deine Blutgruppe nicht kennt, nur deine Sätze vor und lass raten. Kommt eine andere Gruppe heraus, frag nach dem Grund.",
+      "other": "Wenn dich das nächste Mal jemand nach deiner Blutgruppe fragt, lass erst raten. Achte darauf, ob die Gründe zu deinen Sätzen von heute passen.",
+      "open": "Lies jemandem einen deiner Sätze vor und frag, ob er dort auch stimmt. Von Blutgruppen redet ihr erst nach der Antwort.",
+      "mixed": "Nimm aus jeder der gleichauf liegenden Erzählungen einen Satz und such eine echte Szene aus der letzten Woche. Der Satz mit Szene handelt von dir.",
+      "few": "Schreib statt fertiger Beschreibungen einen eigenen Satz über dich. Es soll darin stehen, wann und mit wem.",
+      "many": "Häng an einen deiner Sätze „in Besprechungen“ oder „bei meiner Familie“ an und lies ihn noch einmal. Behalte nur, was dann noch stimmt."
+    },
+    "h": {
+      "count": "Woher deine Sätze stammen",
+      "own": "Vergleich mit deiner Blutgruppe",
+      "hit": "Gewählt",
+      "miss": "Nicht gewählt",
+      "clash": "Was deine Sätze zusammen erzählen",
+      "why": "Warum passen mehrere Erzählungen zugleich?",
+      "sources": "Herkunft aller gewählten Sätze ansehen",
+      "try": "Probier das aus"
+    },
+    "toCards": "Karten zu den Blutgruppen ansehen"
+  }
 }

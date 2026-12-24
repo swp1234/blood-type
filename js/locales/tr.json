@@ -1,11 +1,157 @@
 {
   "meta":{"title":"Kan Grubu Kültür Kartları | Söylence ve kanıt","description":"A, B, O ve AB kişilik kalıplarını bilimsel kanıtlarla birlikte inceleyin."},
   "app":{"eyebrow":"Kültürel söylence · tanı değildir","title":"Kan Grubu Kültür Kartları","subtitle":"Bilinen kalıbı görün, ardından kanıtla yan yana karşılaştırın."},
-  "selection":{"evidence_title":"Araştırma ne diyor?","evidence_body":"10.000'den fazla kişiyle yapılan bir araştırmada kan grubunun kişilik farklılıklarının %0,3'ünden azını açıkladığı bulundu. Bu kartlar sohbet içindir, sizi ölçmez.","source":"Büyük araştırmayı oku","title":"Kan grubu seçin","desc":"Test, hesap veya kişisel bilgi yok. Seçiminiz yalnızca bu tarayıcıda kalır."},
+  "selection":{"evidence_title":"Araştırma ne diyor?","evidence_body":"10.000'den fazla kişiyle yapılan bir araştırmada kan grubunun kişilik farklılıklarının %0,3'ünden azını açıkladığı bulundu. Bu kartlar sohbet içindir, sizi ölçmez.","source":"Büyük araştırmayı oku","title":"Kan grubu seçin","desc":"Bir karta dokunun, hemen açılır. Hesap ya da kişisel bilgi gerekmez, seçiminiz yalnızca bu tarayıcıda kalır."},
   "profiles":{"A":{"short":"Düzenli · düşünceli","title":"Popüler söylencede A grubu","summary":"Geleneksel olarak düzenli, düşünceli ve temkinli diye anlatılır. Bu kültürel bir kalıptır, kişilik sonucu değildir."},"B":{"short":"Yaratıcı · bağımsız","title":"Popüler söylencede B grubu","summary":"Geleneksel olarak yaratıcı, bağımsız ve spontane diye anlatılır. Bu kültürel bir kalıptır, kişilik sonucu değildir."},"O":{"short":"Özgüvenli · sosyal","title":"Popüler söylencede O grubu","summary":"Geleneksel olarak özgüvenli, sosyal ve kararlı diye anlatılır. Bu kültürel bir kalıptır, kişilik sonucu değildir."},"AB":{"short":"Analitik · uyumlu","title":"Popüler söylencede AB grubu","summary":"Geleneksel olarak analitik, uyumlu ve sınıflandırılması zor diye anlatılır. Bu kültürel bir kalıptır, kişilik sonucu değildir."}},
   "result":{"label":"Geleneksel kalıp","reflect_title":"Bir soru olarak kullanın","reflect_body":"Hangi kelimeler tanıdık geliyor, hangileri gelmiyor ve farkı hangi gerçek deneyimler açıklıyor? Örnekler etiketten daha yararlıdır.","evidence_title":"Kanıt kontrolü","evidence_body":"Araştırmalar ABO grubuyla karakter, ilişki, kariyer veya sağlık tahmini yapılmasını desteklemiyor.","source_large":"Büyük araştırma","source_small":"Küçük çalışma ve sınırlar"},
   "common":{"back":"Başka grup seç"},
   "share":{"button":"Kültür kartını paylaş","title":"Kan Grubu Kültür Kartları","text":"Kan grubu kişilik söylencesini araştırmanın gerçek bulgularıyla karşılaştırın.","success":"Seçiminiz eklenmeden paylaşıldı.","copied":"Seçiminiz eklenmeden bağlantı kopyalandı.","error":"Paylaşılamadı. Sayfa adresini kopyalayın."},
   "related":{"title":"Gerçek bir görevle devam edin","reaction":"Tepki süresi","reaction_desc":"Beş tur ölçün","iq":"10 bulmacalık meydan okuma","iq_desc":"Süre olmadan çözün","guide":"Kanıt rehberi","guide_desc":"Kültür, çalışmalar ve sınırlar"},
-  "footer":{"privacy":"Gizlilik","home":"DopaBrain ana sayfa"},"accessibility":{"skip":"Ana içeriğe geç"}
+  "footer":{"privacy":"Gizlilik","home":"DopaBrain ana sayfa"},"accessibility":{"skip":"Ana içeriğe geç"},
+  "play": {
+    "title": "Kan grubu tarifleri, etiketsiz",
+    "desc": "Kan gruplarının karakteri hakkında sık söylenen cümlelerden grup adını çıkardık. Size uyanları seçin, sonra her cümlenin aslında hangi grup için söylendiğini görün.",
+    "meta": "12 cümle · yaklaşık bir dakika",
+    "start": "Etiketsiz seç",
+    "prompt": "Bu cümle size uyuyor mu?",
+    "yes": "Bana uyuyor",
+    "no": "Bana uymuyor",
+    "prev": "Önceki cümle",
+    "ownTitle": "Son olarak, kan grubunuz nedir?",
+    "ownDesc": "Yalnızca seçtiklerinizle karşılaştırmak için. Kaydedilmez, gönderilmez.",
+    "ownUnknown": "Bilmiyorum",
+    "ownDeclined": "Söylemek istemiyorum",
+    "mine": "Sizin grubunuz",
+    "label": "Etiketsiz seçtikleriniz",
+    "again": "Yeniden seç",
+    "share": "Bu oyunu paylaş",
+    "shareText": "Kan grubu ve karakter hakkında 12 cümle, etiketsiz. Hangileri size uyuyor?",
+    "limit": "Çok cümlenin tutması kan grubu inancının doğru olduğu anlamına gelmez. 10.000'den fazla kişiyle yapılan bir araştırmada kan grubu, kişilik farklarının %0,3'ünden azını açıkladı.",
+    "story": {
+      "A": "A grubu için söylenenler",
+      "B": "B grubu için söylenenler",
+      "O": "O grubu için söylenenler",
+      "AB": "AB grubu için söylenenler"
+    },
+    "type": {
+      "A": "A grubu",
+      "B": "B grubu",
+      "O": "O grubu",
+      "AB": "AB grubu"
+    },
+    "count": {
+      "0": "3 cümleden 0",
+      "1": "3 cümleden 1",
+      "2": "3 cümleden 2",
+      "3": "3 cümleden 3"
+    },
+    "s": {
+      "O1": "Yeni tanıştığım biriyle çoğu zaman ilk ben konuşurum.",
+      "A1": "Ortada bir plan olmadan içim rahat etmez.",
+      "AB1": "Canım sıkkınken bile önce nedenini ararım.",
+      "B1": "Bir şey ilgimi çekerse önce onu yaparım.",
+      "A3": "Konuşmadan önce, kulağa nasıl geleceğini bir kez daha düşünürüm.",
+      "O2": "Kimse karar veremiyorsa ben veririm.",
+      "B3": "Dalıp gider, tuhaf fikirlerle geri dönerim.",
+      "AB2": "Yanımdaki kişiye göre bambaşka biri gibi görünürüm.",
+      "A2": "Kimseye yük olmamaya dikkat ederim.",
+      "O3": "Hiç yapmadığım bir işte bile sonucun iyi olacağını düşünürüm.",
+      "AB3": "Planlar değişince çabuk uyum sağlarım.",
+      "B2": "Başkaları farklı düşünse de kendi bildiğim gibi yaparım."
+    },
+    "why": {
+      "O1": "Hemen herkes birkaç kez bir yabancıyla konuşma başlatmıştır. Sustuğumuz günler ise daha zor akla gelir.",
+      "A1": "Sınavdan ya da yolculuktan önce plan yapan çok kişi vardır. Öyle bir haftayı düşünün, cümle uyar.",
+      "AB1": "Öfke geçtikten sonra ilk akla gelen, mantıkla düşündüğümüz kısımdır.",
+      "B1": "Sevdiğiniz bir şeyin tam önünüzde durduğu bir günü düşünün. Çoğu kişi bu cümleye evet der.",
+      "A3": "Çekindiği birinin karşısında ya da bir şey rica ederken herkes sözünü tartar.",
+      "O2": "Öğle yemeğinin yeri gibi küçük şeyleri de sayarsak, hiç karar vermemiş insan azdır.",
+      "B3": "Başkalarının aklından geçeni göremeyiz. Bu yüzden tuhaf fikirler yalnızca bize aitmiş gibi gelir.",
+      "AB2": "Evde ve işte tıpatıp aynı olan insan azdır, bu yüzden çok kişi bu cümlede kendini bulur.",
+      "A2": "Başkasına yük olmak umurumda değil diyen pek çıkmaz. Kulağa hoş gelen bir söz olduğu için seçmesi kolaydır.",
+      "O3": "İyi biten bir işi hatırlayınca, sonucu baştan beri biliyormuşuz gibi gelir.",
+      "AB3": "Planlar değişince istesek de istemesek de uyum sağlarız. Akılda kalan da budur.",
+      "B2": "Tek başına verdiğiniz bir kararı hatırlamanız yeter, cümle uyar. Başkasına uyduğunuz günler hesaba girmez."
+    },
+    "head": {
+      "A": "Seçimleriniz en çok A grubu için söylenenlerle örtüştü",
+      "B": "Seçimleriniz en çok B grubu için söylenenlerle örtüştü",
+      "O": "Seçimleriniz en çok O grubu için söylenenlerle örtüştü",
+      "AB": "Seçimleriniz en çok AB grubu için söylenenlerle örtüştü",
+      "tie": "İki grup berabere kaldı",
+      "spread": "Seçimleriniz tek bir yerde toplanmadı",
+      "few": "Neredeyse hiçbir şey seçmediniz",
+      "none": "Hiçbir cümleyi seçmediniz",
+      "many": "Cümlelerin neredeyse hepsi size uydu"
+    },
+    "body": {
+      "same": "Bu sizin kan grubunuz. Ama etiket olmasa da dört gruptan biri çoğu zaman öne geçer ve bazen tesadüfen sizinki olur.",
+      "other": "Ama bu sizin kan grubunuz değil. Etiket olmayınca başka bir grubun tarifi size daha yakın geldi.",
+      "open": "Bunu kan grubunuzla karşılaştırmadık. Yalnızca, etiketi görmeden en çok cümleyi buradan seçtiğiniz anlamına gelir.",
+      "tie": "İkisinden de aynı sayıda seçtiniz, bu yüzden tek bir birinci yok. Biri sizin grubunuz olsa bile, öteki de aynı ölçüde uydu.",
+      "spread": "Üç ya da daha fazla grup birinciliği paylaşıyor. Size yalnızca bir grubun tarifi uysaydı, seçimleriniz böyle dağılmazdı.",
+      "few": "On iki cümleden yalnızca bir ya da ikisini seçtiniz. Bir gruba yakın olduğunuzu söylemek için bu çok az. Bu tarifler sizi pek anlatamadı.",
+      "none": "On iki cümleden hiçbiri size uymadı. Dört grup için söylenenler de sizi ıskaladı.",
+      "many": "On iki cümleden en az onunu seçtiniz. Dört grup için söylenenlerin neredeyse hepsi tek bir kişiye uyuyorsa, bu cümleler insanları dörde ayıramaz."
+    },
+    "margin": {
+      "clear": "İkinci sıradakinden en az iki cümle fazla.",
+      "narrow": "İkinci sıradakiyle fark bir cümle. Bir seçiminiz farklı olsaydı berabere kalırlardı."
+    },
+    "pair": {
+      "A_B": "Önceden kollayan cümlelerle içinden geleni izleyen cümleleri birlikte seçtiniz. Bu, hazırlığı yapıp yönü gönlünüze bırakmaya daha yakın.",
+      "A_O": "Önceden kollayan cümlelerle öne çıkan cümleleri birlikte seçtiniz. Bu, çevreye bir göz atıp sonra öne geçmeye daha yakın.",
+      "A_AB": "Önceden kollayan cümlelerle durumu tartan cümleleri birlikte seçtiniz. Bu, harekete geçmeden önce her şeyi kafada toparlamaya daha yakın.",
+      "B_O": "İçinden geleni izleyen cümlelerle öne çıkan cümleleri birlikte seçtiniz. Bu, önce yapıp sonra tartmaya daha yakın.",
+      "B_AB": "İçinden geleni izleyen cümlelerle durumu tartan cümleleri birlikte seçtiniz. Bu, istediğinizi yapmaya yakın, yeter ki nedeni size mantıklı gelsin.",
+      "O_AB": "Öne çıkan cümlelerle durumu tartan cümleleri birlikte seçtiniz. Bu, önde dururken durum değişince yöntemi de değiştirmeye daha yakın."
+    },
+    "solo": {
+      "A": "Seçtiklerinizin hepsi önceden kollayan cümleler. İçinden geleni izleyen ya da öne çıkan cümleleri seçmediniz.",
+      "B": "Seçtiklerinizin hepsi içinden geleni izleyen cümleler. Önceden kollayan ya da durumu tartan cümleleri seçmediniz.",
+      "O": "Seçtiklerinizin hepsi öne çıkan cümleler. Temkinli olan ya da durumu tartan cümleleri seçmediniz.",
+      "AB": "Seçtiklerinizin hepsi durumu tartan cümleler. Öne çıkan ya da içinden geleni izleyen cümleleri seçmediniz."
+    },
+    "clash": {
+      "A1_B1": "İçiniz planla rahat ediyor, yine de ilginizi çekeni önce yapıyorsunuz. Belki plan görevler için, içinizden geldiği gibi davranmak sevdiğiniz işler içindir.",
+      "A3_O1": "Sözünüzün nasıl duyulacağını düşünüyorsunuz, yine de ilk siz konuşuyorsunuz. Belki kaygınız yok değil, kaygıya rağmen adım atıyorsunuz.",
+      "A2_B2": "Kimseye yük olmak istemiyorsunuz, yine de kendi yönteminizden vazgeçmiyorsunuz. Belki başkalarına dokunan işlerle kendi kararınızı ayırıyorsunuz.",
+      "AB1_O3": "Neden arıyorsunuz, yine de yeni bir işin iyi gideceğini düşünüyorsunuz. Belki iyimser başlıyor, bir şey aksayınca nedenine bakıyorsunuz.",
+      "A1_AB3": "İçiniz planla rahat ediyor, yine de plan değişince çabuk uyuyorsunuz. Belki sizi rahatlatan plana uymak değil, bir planın olmasıdır.",
+      "none": "Seçtikleriniz arasında açıkça çelişen bir çift yok. Tek bir kişinin sözleri gibi okunuyor."
+    },
+    "own": {
+      "0": "Kendi grubunuz için söylenenlerden hiçbirini seçmediniz. Etiketi görseydiniz değişir miydi?",
+      "1": "Kendi grubunuz için söylenenlerden yalnızca birini seçtiniz. Tutmayanlar tutanlardan fazla.",
+      "2": "Kendi grubunuz için söylenenlerden ikisini seçtiniz. Biri tutmadı.",
+      "3": "Kendi grubunuz için söylenen üç cümlenin hepsini, üstelik etiketi görmeden seçtiniz.",
+      "unknown": "Kan grubunuzu bilmemeniz sorun değil. Seçtiklerinizin anlattığı şey aynı kalıyor.",
+      "declined": "Kan grubunuzu söylemediniz, bu yüzden karşılaştırmayı atladık. Yukarıdaki sayılara kendi içinizde bakabilirsiniz."
+    },
+    "reach": {
+      "1": "Yalnızca bir grup için söylenenlerden seçtiniz. Yine de aşağıdaki cümleleri her gruptan insan kolayca seçebilir. Ne zaman olduğu yazmadığı için uyan sahneyi okuyan ekler.",
+      "2": "Tek bir kan grubunuz var ama iki grup için söylenenlerden seçtiniz. Ne zaman ve kiminle olduğu yazmadığı için uyan sahneyi siz eklersiniz.",
+      "3": "Tek bir kan grubunuz var ama üç grup için söylenenlerden seçtiniz. Ne zaman olduğunu söylemeyen bir cümle, birçok kişinin anılarına kolayca oturur.",
+      "4": "Tek bir kan grubunuz var ama dört grubun hepsinden seçtiniz. Bu kadar geniş cümleler, okuyan hemen herkese kişisel gelir."
+    },
+    "try": {
+      "same": "Kan grubunuzu bilmeyen bir arkadaşınıza yalnızca seçtiğiniz cümleleri okuyun ve tahmin etmesini isteyin. Başka bir grup derse nedenini de sorun.",
+      "other": "Bir dahaki sefere kan grubunuz sorulduğunda önce tahmin ettirin. Öne sürülen nedenler bugün seçtiklerinize benziyor mu, dinleyin.",
+      "open": "Seçtiğiniz bir cümleyi arkadaşınıza okuyun ve onun için de geçerli mi diye sorun. Kan grubundan yanıtını aldıktan sonra söz edin.",
+      "mixed": "Berabere kalan her gruptan bir cümle alın ve geçen haftadan gerçek bir an arayın. Anısı olan cümle sizi anlatıyor.",
+      "few": "Hazır tarifler yerine kendiniz hakkında bir cümle yazın. İçinde ne zaman ve kiminle olduğu mutlaka bulunsun.",
+      "many": "Seçtiğiniz bir cümleye “toplantılarda” ya da “ailemin yanında” ekleyip yeniden okuyun. Yalnızca hâlâ doğru olanları tutun."
+    },
+    "h": {
+      "count": "Seçtikleriniz nereden geldi",
+      "own": "Kendi grubunuzla karşılaştırma",
+      "hit": "Seçtikleriniz",
+      "miss": "Seçmedikleriniz",
+      "clash": "Seçtikleriniz birlikte ne söylüyor",
+      "why": "Neden birkaç grup aynı anda uyuyor?",
+      "sources": "Her cümlenin kaynağını gör",
+      "try": "Bunu deneyin"
+    },
+    "toCards": "Kan grubu kartlarını gör"
+  }
 }
