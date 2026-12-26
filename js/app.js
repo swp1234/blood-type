@@ -142,7 +142,7 @@
           status.textContent = window.i18n.t("share.success");
           return;
         }
-        await navigator.clipboard.writeText(`${shareData.text} ${shareData.url}`);
+        if (!await SaveShare.copy(`${shareData.text} ${shareData.url}`)) return;
         this.track("blood_type_culture_share", { method: "clipboard" });
         status.textContent = window.i18n.t("share.copied");
       } catch (error) {
